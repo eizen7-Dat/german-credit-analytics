@@ -1,0 +1,1001 @@
+﻿id,age,sex,job,housing,saving_accounts,checking_account,credit_amount,duration,purpose,age_group,job_desc,monthly_payment,segmento,segmento_nombre
+0,67,male,2,own,unknown,little,1169,6,radio/TV,51+,skilled,194.83,0,"Mayores, crédito pequeño"
+1,22,female,2,own,little,moderate,5951,48,radio/TV,19-25,skilled,123.98,2,Crédito alto y largo plazo
+2,49,male,1,own,little,unknown,2096,12,education,36-50,unskilled resident,174.67,0,"Mayores, crédito pequeño"
+3,45,male,2,free,little,little,7882,42,furniture/equipment,36-50,skilled,187.67,2,Crédito alto y largo plazo
+4,53,male,2,free,little,little,4870,24,car,51+,skilled,202.92,0,"Mayores, crédito pequeño"
+5,35,male,1,free,unknown,unknown,9055,36,education,26-35,unskilled resident,251.53,2,Crédito alto y largo plazo
+6,53,male,2,own,quite rich,unknown,2835,24,furniture/equipment,51+,skilled,118.13,0,"Mayores, crédito pequeño"
+7,35,male,3,rent,little,moderate,6948,36,car,26-35,highly skilled,193.0,2,Crédito alto y largo plazo
+8,61,male,1,own,rich,unknown,3059,12,radio/TV,51+,unskilled resident,254.92,0,"Mayores, crédito pequeño"
+9,28,male,3,own,little,moderate,5234,30,car,26-35,highly skilled,174.47,2,Crédito alto y largo plazo
+10,25,female,2,rent,little,moderate,1295,12,car,19-25,skilled,107.92,1,"Jóvenes, crédito pequeño"
+11,24,female,2,rent,little,little,4308,48,business,19-25,skilled,89.75,2,Crédito alto y largo plazo
+12,22,female,2,own,little,moderate,1567,12,radio/TV,19-25,skilled,130.58,1,"Jóvenes, crédito pequeño"
+13,60,male,1,own,little,little,1199,24,car,51+,unskilled resident,49.96,0,"Mayores, crédito pequeño"
+14,28,female,2,rent,little,little,1403,15,car,26-35,skilled,93.53,1,"Jóvenes, crédito pequeño"
+15,32,female,1,own,moderate,little,1282,24,radio/TV,26-35,unskilled resident,53.42,1,"Jóvenes, crédito pequeño"
+16,53,male,2,own,unknown,unknown,2424,24,radio/TV,51+,skilled,101.0,0,"Mayores, crédito pequeño"
+17,25,male,2,own,unknown,little,8072,30,business,19-25,skilled,269.07,2,Crédito alto y largo plazo
+18,44,female,3,free,little,moderate,12579,24,car,36-50,highly skilled,524.13,2,Crédito alto y largo plazo
+19,31,male,2,own,quite rich,unknown,3430,24,radio/TV,26-35,skilled,142.92,2,Crédito alto y largo plazo
+20,48,male,2,own,little,unknown,2134,9,car,36-50,skilled,237.11,0,"Mayores, crédito pequeño"
+21,44,male,2,rent,quite rich,little,2647,6,radio/TV,36-50,skilled,441.17,0,"Mayores, crédito pequeño"
+22,48,male,1,rent,little,little,2241,10,car,36-50,unskilled resident,224.1,0,"Mayores, crédito pequeño"
+23,44,male,2,own,moderate,moderate,1804,12,car,36-50,skilled,150.33,0,"Mayores, crédito pequeño"
+24,26,male,2,own,unknown,unknown,2069,10,furniture/equipment,26-35,skilled,206.9,1,"Jóvenes, crédito pequeño"
+25,36,male,1,own,little,little,1374,6,furniture/equipment,36-50,unskilled resident,229.0,1,"Jóvenes, crédito pequeño"
+26,39,male,1,own,little,unknown,426,6,radio/TV,36-50,unskilled resident,71.0,1,"Jóvenes, crédito pequeño"
+27,42,female,2,rent,rich,rich,409,12,radio/TV,36-50,skilled,34.08,1,"Jóvenes, crédito pequeño"
+28,34,male,2,own,little,moderate,2415,7,radio/TV,26-35,skilled,345.0,1,"Jóvenes, crédito pequeño"
+29,63,male,2,own,little,little,6836,60,business,51+,skilled,113.93,2,Crédito alto y largo plazo
+30,36,male,2,own,rich,moderate,1913,18,business,36-50,skilled,106.28,1,"Jóvenes, crédito pequeño"
+31,27,male,2,own,little,little,4020,24,furniture/equipment,26-35,skilled,167.5,2,Crédito alto y largo plazo
+32,30,male,2,own,moderate,moderate,5866,18,car,26-35,skilled,325.89,2,Crédito alto y largo plazo
+33,57,male,1,rent,unknown,unknown,1264,12,business,51+,unskilled resident,105.33,0,"Mayores, crédito pequeño"
+34,33,female,3,own,little,rich,1474,12,furniture/equipment,26-35,highly skilled,122.83,1,"Jóvenes, crédito pequeño"
+35,25,male,1,own,little,moderate,4746,45,radio/TV,19-25,unskilled resident,105.47,2,Crédito alto y largo plazo
+36,31,male,2,free,little,unknown,6110,48,education,26-35,skilled,127.29,2,Crédito alto y largo plazo
+37,37,male,2,own,little,rich,2100,18,radio/TV,36-50,skilled,116.67,1,"Jóvenes, crédito pequeño"
+38,37,male,2,own,little,rich,1225,10,domestic appliances,36-50,skilled,122.5,1,"Jóvenes, crédito pequeño"
+39,24,male,2,own,little,moderate,458,9,radio/TV,19-25,skilled,50.89,1,"Jóvenes, crédito pequeño"
+40,30,male,3,own,quite rich,unknown,2333,30,radio/TV,26-35,highly skilled,77.77,2,Crédito alto y largo plazo
+41,26,male,2,own,quite rich,moderate,1158,12,radio/TV,26-35,skilled,96.5,1,"Jóvenes, crédito pequeño"
+42,44,male,1,own,little,moderate,6204,18,repairs,36-50,unskilled resident,344.67,2,Crédito alto y largo plazo
+43,24,male,2,rent,moderate,little,6187,30,car,19-25,skilled,206.23,2,Crédito alto y largo plazo
+44,58,female,1,free,little,little,6143,48,car,51+,unskilled resident,127.98,2,Crédito alto y largo plazo
+45,35,female,3,own,little,unknown,1393,11,car,26-35,highly skilled,126.64,1,"Jóvenes, crédito pequeño"
+46,39,male,2,own,quite rich,unknown,2299,36,radio/TV,36-50,skilled,63.86,2,Crédito alto y largo plazo
+47,23,female,0,rent,quite rich,little,1352,6,car,19-25,unskilled non-resident,225.33,1,"Jóvenes, crédito pequeño"
+48,39,male,1,own,little,unknown,7228,11,car,36-50,unskilled resident,657.09,2,Crédito alto y largo plazo
+49,28,female,2,own,moderate,unknown,2073,12,radio/TV,26-35,skilled,172.75,1,"Jóvenes, crédito pequeño"
+50,29,male,1,own,unknown,moderate,2333,24,furniture/equipment,26-35,unskilled resident,97.21,1,"Jóvenes, crédito pequeño"
+51,30,male,3,own,little,moderate,5965,27,car,26-35,highly skilled,220.93,2,Crédito alto y largo plazo
+52,25,male,2,own,little,unknown,1262,12,radio/TV,19-25,skilled,105.17,1,"Jóvenes, crédito pequeño"
+53,31,male,2,own,unknown,unknown,3378,18,car,26-35,skilled,187.67,1,"Jóvenes, crédito pequeño"
+54,57,male,2,free,little,moderate,2225,36,car,51+,skilled,61.81,0,"Mayores, crédito pequeño"
+55,26,male,1,own,unknown,unknown,783,6,car,26-35,unskilled resident,130.5,1,"Jóvenes, crédito pequeño"
+56,52,male,3,own,unknown,moderate,6468,12,radio/TV,51+,highly skilled,539.0,0,"Mayores, crédito pequeño"
+57,31,female,2,own,little,unknown,9566,36,radio/TV,26-35,skilled,265.72,2,Crédito alto y largo plazo
+58,23,female,3,own,little,rich,1961,18,car,19-25,highly skilled,108.94,1,"Jóvenes, crédito pequeño"
+59,23,female,1,rent,little,little,6229,36,furniture/equipment,19-25,unskilled resident,173.03,2,Crédito alto y largo plazo
+60,27,male,2,own,little,moderate,1391,9,business,26-35,skilled,154.56,1,"Jóvenes, crédito pequeño"
+61,50,male,2,own,unknown,moderate,1537,15,radio/TV,36-50,skilled,102.47,0,"Mayores, crédito pequeño"
+62,61,male,3,free,little,moderate,1953,36,business,51+,highly skilled,54.25,0,"Mayores, crédito pequeño"
+63,25,male,2,own,little,moderate,14421,48,business,19-25,skilled,300.44,2,Crédito alto y largo plazo
+64,26,female,2,own,little,unknown,3181,24,radio/TV,26-35,skilled,132.54,1,"Jóvenes, crédito pequeño"
+65,48,male,2,own,unknown,unknown,5190,27,repairs,36-50,skilled,192.22,2,Crédito alto y largo plazo
+66,29,female,2,own,little,unknown,2171,12,radio/TV,26-35,skilled,180.92,1,"Jóvenes, crédito pequeño"
+67,22,male,2,own,rich,moderate,1007,12,car,19-25,skilled,83.92,1,"Jóvenes, crédito pequeño"
+68,37,male,2,free,little,unknown,1819,36,education,36-50,skilled,50.53,2,Crédito alto y largo plazo
+69,25,female,2,own,unknown,unknown,2394,36,radio/TV,19-25,skilled,66.5,2,Crédito alto y largo plazo
+70,30,female,2,own,little,unknown,8133,36,car,26-35,skilled,225.92,2,Crédito alto y largo plazo
+71,46,male,1,rent,unknown,unknown,730,7,radio/TV,36-50,unskilled resident,104.29,0,"Mayores, crédito pequeño"
+72,51,male,3,free,little,little,1164,8,vacation/others,51+,highly skilled,145.5,0,"Mayores, crédito pequeño"
+73,41,female,1,own,little,moderate,5954,42,business,36-50,unskilled resident,141.76,2,Crédito alto y largo plazo
+74,40,male,3,own,unknown,little,1977,36,education,36-50,highly skilled,54.92,2,Crédito alto y largo plazo
+75,66,male,3,free,little,little,1526,12,car,51+,highly skilled,127.17,0,"Mayores, crédito pequeño"
+76,34,male,2,own,little,little,3965,42,radio/TV,26-35,skilled,94.4,2,Crédito alto y largo plazo
+77,51,male,2,own,little,moderate,4771,11,radio/TV,51+,skilled,433.73,0,"Mayores, crédito pequeño"
+78,39,male,1,own,unknown,unknown,9436,54,car,36-50,unskilled resident,174.74,2,Crédito alto y largo plazo
+79,22,male,2,own,little,moderate,3832,30,furniture/equipment,19-25,skilled,127.73,2,Crédito alto y largo plazo
+80,44,female,2,own,unknown,unknown,5943,24,radio/TV,36-50,skilled,247.63,2,Crédito alto y largo plazo
+81,47,male,2,own,quite rich,unknown,1213,15,radio/TV,36-50,skilled,80.87,0,"Mayores, crédito pequeño"
+82,24,female,1,rent,moderate,unknown,1568,18,business,19-25,unskilled resident,87.11,1,"Jóvenes, crédito pequeño"
+83,58,female,1,own,little,little,1755,24,vacation/others,51+,unskilled resident,73.13,0,"Mayores, crédito pequeño"
+84,52,male,1,own,little,little,2315,10,radio/TV,51+,unskilled resident,231.5,0,"Mayores, crédito pequeño"
+85,29,female,3,own,little,unknown,1412,12,business,26-35,highly skilled,117.67,1,"Jóvenes, crédito pequeño"
+86,27,female,2,own,little,moderate,1295,18,furniture/equipment,26-35,skilled,71.94,1,"Jóvenes, crédito pequeño"
+87,47,male,2,free,moderate,moderate,12612,36,education,36-50,skilled,350.33,2,Crédito alto y largo plazo
+88,30,male,3,own,moderate,little,2249,18,car,26-35,highly skilled,124.94,1,"Jóvenes, crédito pequeño"
+89,28,male,2,own,little,little,1108,12,repairs,26-35,skilled,92.33,1,"Jóvenes, crédito pequeño"
+90,56,male,2,own,little,unknown,618,12,radio/TV,51+,skilled,51.5,0,"Mayores, crédito pequeño"
+91,54,male,2,own,little,little,1409,12,car,51+,skilled,117.42,0,"Mayores, crédito pequeño"
+92,33,female,1,own,unknown,unknown,797,12,radio/TV,26-35,unskilled resident,66.42,1,"Jóvenes, crédito pequeño"
+93,20,male,2,rent,unknown,rich,3617,24,furniture/equipment,19-25,skilled,150.71,1,"Jóvenes, crédito pequeño"
+94,54,male,2,own,rich,moderate,1318,12,car,51+,skilled,109.83,0,"Mayores, crédito pequeño"
+95,58,male,2,rent,little,moderate,15945,54,business,51+,skilled,295.28,2,Crédito alto y largo plazo
+96,61,female,2,own,unknown,unknown,2012,12,education,51+,skilled,167.67,0,"Mayores, crédito pequeño"
+97,34,male,2,own,moderate,moderate,2622,18,business,26-35,skilled,145.67,1,"Jóvenes, crédito pequeño"
+98,36,male,2,own,little,moderate,2337,36,radio/TV,36-50,skilled,64.92,2,Crédito alto y largo plazo
+99,36,male,3,rent,unknown,moderate,7057,20,car,36-50,highly skilled,352.85,2,Crédito alto y largo plazo
+100,41,male,1,rent,moderate,unknown,1469,24,car,36-50,unskilled resident,61.21,1,"Jóvenes, crédito pequeño"
+101,24,male,2,rent,little,moderate,2323,36,radio/TV,19-25,skilled,64.53,2,Crédito alto y largo plazo
+102,24,female,2,own,little,unknown,932,6,radio/TV,19-25,skilled,155.33,1,"Jóvenes, crédito pequeño"
+103,35,male,2,rent,little,moderate,1919,9,furniture/equipment,26-35,skilled,213.22,1,"Jóvenes, crédito pequeño"
+104,26,male,2,rent,unknown,unknown,2445,12,car,26-35,skilled,203.75,1,"Jóvenes, crédito pequeño"
+105,39,male,3,own,little,moderate,11938,24,vacation/others,36-50,highly skilled,497.42,2,Crédito alto y largo plazo
+106,39,male,3,own,little,unknown,6458,18,car,36-50,highly skilled,358.78,2,Crédito alto y largo plazo
+107,32,male,2,own,little,moderate,6078,12,car,26-35,skilled,506.5,1,"Jóvenes, crédito pequeño"
+108,30,female,2,own,unknown,little,7721,24,furniture/equipment,26-35,skilled,321.71,2,Crédito alto y largo plazo
+109,35,male,2,own,quite rich,moderate,1410,14,business,26-35,skilled,100.71,1,"Jóvenes, crédito pequeño"
+110,31,male,2,own,moderate,moderate,1449,6,business,26-35,skilled,241.5,1,"Jóvenes, crédito pequeño"
+111,23,female,2,rent,little,rich,392,15,education,19-25,skilled,26.13,1,"Jóvenes, crédito pequeño"
+112,28,male,1,rent,little,moderate,6260,18,car,26-35,unskilled resident,347.78,2,Crédito alto y largo plazo
+113,25,female,2,own,little,unknown,7855,36,car,19-25,skilled,218.19,2,Crédito alto y largo plazo
+114,35,male,2,own,quite rich,little,1680,12,radio/TV,26-35,skilled,140.0,1,"Jóvenes, crédito pequeño"
+115,47,male,2,own,unknown,unknown,3578,48,radio/TV,36-50,skilled,74.54,2,Crédito alto y largo plazo
+116,30,female,3,own,unknown,little,7174,42,radio/TV,26-35,highly skilled,170.81,2,Crédito alto y largo plazo
+117,27,female,2,rent,unknown,little,2132,10,furniture/equipment,26-35,skilled,213.2,1,"Jóvenes, crédito pequeño"
+118,23,female,2,own,quite rich,little,4281,33,furniture/equipment,19-25,skilled,129.73,2,Crédito alto y largo plazo
+119,36,male,3,own,quite rich,moderate,2366,12,car,36-50,highly skilled,197.17,1,"Jóvenes, crédito pequeño"
+120,25,female,2,own,little,little,1835,21,radio/TV,19-25,skilled,87.38,1,"Jóvenes, crédito pequeño"
+121,41,female,3,rent,little,unknown,3868,24,car,36-50,highly skilled,161.17,2,Crédito alto y largo plazo
+122,24,male,1,rent,little,unknown,1768,12,furniture/equipment,19-25,unskilled resident,147.33,1,"Jóvenes, crédito pequeño"
+123,63,male,2,free,little,rich,781,10,car,51+,skilled,78.1,0,"Mayores, crédito pequeño"
+124,27,female,2,rent,unknown,moderate,1924,18,furniture/equipment,26-35,skilled,106.89,1,"Jóvenes, crédito pequeño"
+125,30,male,2,own,little,little,2121,12,car,26-35,skilled,176.75,1,"Jóvenes, crédito pequeño"
+126,40,male,1,own,little,little,701,12,radio/TV,36-50,unskilled resident,58.42,1,"Jóvenes, crédito pequeño"
+127,30,male,2,own,little,moderate,639,12,repairs,26-35,skilled,53.25,1,"Jóvenes, crédito pequeño"
+128,34,male,3,own,little,moderate,1860,12,car,26-35,highly skilled,155.0,1,"Jóvenes, crédito pequeño"
+129,29,female,2,own,little,little,3499,12,car,26-35,skilled,291.58,1,"Jóvenes, crédito pequeño"
+130,24,female,2,own,unknown,moderate,8487,48,car,19-25,skilled,176.81,2,Crédito alto y largo plazo
+131,29,male,2,own,little,little,6887,36,education,26-35,skilled,191.31,2,Crédito alto y largo plazo
+132,27,male,1,own,little,unknown,2708,15,furniture/equipment,26-35,unskilled resident,180.53,1,"Jóvenes, crédito pequeño"
+133,47,male,2,free,little,unknown,1984,18,furniture/equipment,36-50,skilled,110.22,0,"Mayores, crédito pequeño"
+134,21,female,2,own,moderate,unknown,10144,60,radio/TV,19-25,skilled,169.07,2,Crédito alto y largo plazo
+135,38,female,2,own,unknown,unknown,1240,12,radio/TV,36-50,skilled,103.33,1,"Jóvenes, crédito pequeño"
+136,27,male,2,own,rich,unknown,8613,27,car,26-35,skilled,319.0,2,Crédito alto y largo plazo
+137,66,male,1,own,quite rich,moderate,766,12,radio/TV,51+,unskilled resident,63.83,0,"Mayores, crédito pequeño"
+138,35,male,2,own,unknown,moderate,2728,15,radio/TV,26-35,skilled,181.87,1,"Jóvenes, crédito pequeño"
+139,44,female,1,rent,little,rich,1881,12,radio/TV,36-50,unskilled resident,156.75,0,"Mayores, crédito pequeño"
+140,27,male,0,own,rich,rich,709,6,car,26-35,unskilled non-resident,118.17,1,"Jóvenes, crédito pequeño"
+141,30,female,3,own,little,moderate,4795,36,radio/TV,26-35,highly skilled,133.19,2,Crédito alto y largo plazo
+142,27,male,3,own,little,little,3416,27,radio/TV,26-35,highly skilled,126.52,2,Crédito alto y largo plazo
+143,22,male,2,own,little,little,2462,18,furniture/equipment,19-25,skilled,136.78,1,"Jóvenes, crédito pequeño"
+144,23,female,2,own,little,unknown,2288,21,furniture/equipment,19-25,skilled,108.95,1,"Jóvenes, crédito pequeño"
+145,30,male,2,own,moderate,moderate,3566,48,business,26-35,skilled,74.29,2,Crédito alto y largo plazo
+146,39,female,2,own,little,little,860,6,car,36-50,skilled,143.33,1,"Jóvenes, crédito pequeño"
+147,51,female,2,own,moderate,unknown,682,12,car,51+,skilled,56.83,0,"Mayores, crédito pequeño"
+148,28,male,2,own,little,little,5371,36,furniture/equipment,26-35,skilled,149.19,2,Crédito alto y largo plazo
+149,46,male,2,own,rich,unknown,1582,18,radio/TV,36-50,skilled,87.89,0,"Mayores, crédito pequeño"
+150,42,male,2,free,moderate,unknown,1346,6,radio/TV,36-50,skilled,224.33,0,"Mayores, crédito pequeño"
+151,38,male,2,own,little,unknown,1924,10,radio/TV,36-50,skilled,192.4,1,"Jóvenes, crédito pequeño"
+152,24,male,2,own,little,rich,5848,36,radio/TV,19-25,skilled,162.44,2,Crédito alto y largo plazo
+153,29,female,2,rent,rich,moderate,7758,24,car,26-35,skilled,323.25,2,Crédito alto y largo plazo
+154,36,male,3,rent,moderate,moderate,6967,24,business,36-50,highly skilled,290.29,2,Crédito alto y largo plazo
+155,20,female,2,rent,little,little,1282,12,furniture/equipment,19-25,skilled,106.83,1,"Jóvenes, crédito pequeño"
+156,48,male,2,own,moderate,little,1288,9,repairs,36-50,skilled,143.11,0,"Mayores, crédito pequeño"
+157,45,male,1,own,little,little,339,12,education,36-50,unskilled resident,28.25,0,"Mayores, crédito pequeño"
+158,38,male,2,own,moderate,moderate,3512,24,car,36-50,skilled,146.33,2,Crédito alto y largo plazo
+159,34,male,1,own,unknown,unknown,1898,6,radio/TV,26-35,unskilled resident,316.33,1,"Jóvenes, crédito pequeño"
+160,36,male,2,own,moderate,unknown,2872,24,radio/TV,36-50,skilled,119.67,1,"Jóvenes, crédito pequeño"
+161,30,female,2,own,little,unknown,1055,18,car,26-35,skilled,58.61,1,"Jóvenes, crédito pequeño"
+162,36,male,2,own,quite rich,unknown,1262,15,domestic appliances,36-50,skilled,84.13,1,"Jóvenes, crédito pequeño"
+163,70,male,3,free,little,moderate,7308,10,car,51+,highly skilled,730.8,0,"Mayores, crédito pequeño"
+164,36,male,2,own,quite rich,unknown,909,36,car,36-50,skilled,25.25,1,"Jóvenes, crédito pequeño"
+165,32,male,2,own,quite rich,unknown,2978,6,furniture/equipment,26-35,skilled,496.33,1,"Jóvenes, crédito pequeño"
+166,33,female,2,own,little,little,1131,18,furniture/equipment,26-35,skilled,62.83,1,"Jóvenes, crédito pequeño"
+167,20,female,2,own,rich,moderate,1577,11,furniture/equipment,19-25,skilled,143.36,1,"Jóvenes, crédito pequeño"
+168,25,female,2,rent,little,unknown,3972,24,furniture/equipment,19-25,skilled,165.5,2,Crédito alto y largo plazo
+169,31,male,2,own,little,moderate,1935,24,business,26-35,skilled,80.63,1,"Jóvenes, crédito pequeño"
+170,33,male,2,rent,little,little,950,15,car,26-35,skilled,63.33,1,"Jóvenes, crédito pequeño"
+171,26,female,2,own,little,unknown,763,12,furniture/equipment,26-35,skilled,63.58,1,"Jóvenes, crédito pequeño"
+172,34,female,3,own,little,moderate,2064,24,furniture/equipment,26-35,highly skilled,86.0,1,"Jóvenes, crédito pequeño"
+173,33,male,2,own,little,moderate,1414,8,radio/TV,26-35,skilled,176.75,1,"Jóvenes, crédito pequeño"
+174,26,male,2,own,little,little,3414,21,education,26-35,skilled,162.57,1,"Jóvenes, crédito pequeño"
+175,53,female,3,own,unknown,unknown,7485,30,car,51+,highly skilled,249.5,2,Crédito alto y largo plazo
+176,42,male,2,own,little,little,2577,12,furniture/equipment,36-50,skilled,214.75,0,"Mayores, crédito pequeño"
+177,52,male,2,own,quite rich,little,338,6,radio/TV,51+,skilled,56.33,0,"Mayores, crédito pequeño"
+178,31,male,3,rent,little,unknown,1963,12,radio/TV,26-35,highly skilled,163.58,1,"Jóvenes, crédito pequeño"
+179,65,male,2,own,little,little,571,21,car,51+,skilled,27.19,0,"Mayores, crédito pequeño"
+180,28,male,2,own,little,unknown,9572,36,business,26-35,skilled,265.89,2,Crédito alto y largo plazo
+181,30,male,3,own,little,moderate,4455,36,business,26-35,highly skilled,123.75,2,Crédito alto y largo plazo
+182,40,male,1,own,unknown,little,1647,21,car,36-50,unskilled resident,78.43,1,"Jóvenes, crédito pequeño"
+183,50,male,2,own,rich,unknown,3777,24,furniture/equipment,36-50,skilled,157.38,0,"Mayores, crédito pequeño"
+184,36,male,2,own,little,moderate,884,18,car,36-50,skilled,49.11,1,"Jóvenes, crédito pequeño"
+185,31,male,2,own,little,unknown,1360,15,radio/TV,26-35,skilled,90.67,1,"Jóvenes, crédito pequeño"
+186,74,female,3,free,little,moderate,5129,9,car,51+,highly skilled,569.89,0,"Mayores, crédito pequeño"
+187,68,male,0,free,little,moderate,1175,16,car,51+,unskilled non-resident,73.44,0,"Mayores, crédito pequeño"
+188,20,male,2,own,moderate,little,674,12,radio/TV,19-25,skilled,56.17,1,"Jóvenes, crédito pequeño"
+189,33,female,2,own,little,moderate,3244,18,furniture/equipment,26-35,skilled,180.22,1,"Jóvenes, crédito pequeño"
+190,54,male,3,own,rich,unknown,4591,24,business,51+,highly skilled,191.29,0,"Mayores, crédito pequeño"
+191,34,male,1,free,moderate,moderate,3844,48,business,26-35,unskilled resident,80.08,2,Crédito alto y largo plazo
+192,36,male,2,own,little,moderate,3915,27,business,36-50,skilled,145.0,2,Crédito alto y largo plazo
+193,29,male,2,rent,little,unknown,2108,6,radio/TV,26-35,skilled,351.33,1,"Jóvenes, crédito pequeño"
+194,21,male,2,rent,moderate,moderate,3031,45,radio/TV,19-25,skilled,67.36,2,Crédito alto y largo plazo
+195,34,female,3,own,little,moderate,1501,9,education,26-35,highly skilled,166.78,1,"Jóvenes, crédito pequeño"
+196,28,female,2,own,little,unknown,1382,6,radio/TV,26-35,skilled,230.33,1,"Jóvenes, crédito pequeño"
+197,27,female,2,rent,moderate,moderate,951,12,furniture/equipment,26-35,skilled,79.25,1,"Jóvenes, crédito pequeño"
+198,36,male,2,free,unknown,moderate,2760,24,car,36-50,skilled,115.0,1,"Jóvenes, crédito pequeño"
+199,40,male,3,own,little,moderate,4297,18,furniture/equipment,36-50,highly skilled,238.72,1,"Jóvenes, crédito pequeño"
+200,52,male,2,own,quite rich,unknown,936,9,education,51+,skilled,104.0,0,"Mayores, crédito pequeño"
+201,27,male,1,own,little,little,1168,12,car,26-35,unskilled resident,97.33,1,"Jóvenes, crédito pequeño"
+202,26,male,2,own,little,unknown,5117,27,business,26-35,skilled,189.52,2,Crédito alto y largo plazo
+203,21,male,2,rent,little,little,902,12,education,19-25,skilled,75.17,1,"Jóvenes, crédito pequeño"
+204,38,male,1,own,little,unknown,1495,12,car,36-50,unskilled resident,124.58,1,"Jóvenes, crédito pequeño"
+205,38,male,3,free,little,little,10623,30,car,36-50,highly skilled,354.1,2,Crédito alto y largo plazo
+206,43,male,2,own,little,unknown,1935,12,furniture/equipment,36-50,skilled,161.25,0,"Mayores, crédito pequeño"
+207,26,male,2,own,little,moderate,1424,12,domestic appliances,26-35,skilled,118.67,1,"Jóvenes, crédito pequeño"
+208,21,male,1,own,little,little,6568,24,business,19-25,unskilled resident,273.67,2,Crédito alto y largo plazo
+209,55,male,2,own,rich,unknown,1413,12,car,51+,skilled,117.75,0,"Mayores, crédito pequeño"
+210,33,male,2,own,unknown,unknown,3074,9,radio/TV,26-35,skilled,341.56,1,"Jóvenes, crédito pequeño"
+211,45,female,1,own,unknown,unknown,3835,36,radio/TV,36-50,unskilled resident,106.53,2,Crédito alto y largo plazo
+212,50,male,2,own,little,little,5293,27,business,36-50,skilled,196.04,2,Crédito alto y largo plazo
+213,66,male,3,own,little,rich,1908,30,business,51+,highly skilled,63.6,0,"Mayores, crédito pequeño"
+214,51,male,2,own,unknown,unknown,3342,36,radio/TV,51+,skilled,92.83,2,Crédito alto y largo plazo
+215,39,female,1,own,unknown,moderate,932,6,education,36-50,unskilled resident,155.33,1,"Jóvenes, crédito pequeño"
+216,31,male,2,own,little,little,3104,18,business,26-35,skilled,172.44,1,"Jóvenes, crédito pequeño"
+217,23,male,2,own,little,rich,3913,36,radio/TV,19-25,skilled,108.69,2,Crédito alto y largo plazo
+218,24,male,1,rent,little,little,3021,24,furniture/equipment,19-25,unskilled resident,125.88,1,"Jóvenes, crédito pequeño"
+219,64,female,2,own,little,unknown,1364,10,car,51+,skilled,136.4,0,"Mayores, crédito pequeño"
+220,26,male,1,own,little,moderate,625,12,radio/TV,26-35,unskilled resident,52.08,1,"Jóvenes, crédito pequeño"
+221,23,female,2,rent,unknown,little,1200,12,education,19-25,skilled,100.0,1,"Jóvenes, crédito pequeño"
+222,30,male,2,own,little,unknown,707,12,radio/TV,26-35,skilled,58.92,1,"Jóvenes, crédito pequeño"
+223,32,male,2,own,unknown,unknown,2978,24,business,26-35,skilled,124.08,1,"Jóvenes, crédito pequeño"
+224,30,male,2,own,little,unknown,4657,15,car,26-35,skilled,310.47,1,"Jóvenes, crédito pequeño"
+225,27,male,2,own,little,unknown,2613,36,repairs,26-35,skilled,72.58,2,Crédito alto y largo plazo
+226,27,male,2,own,rich,moderate,10961,48,radio/TV,26-35,skilled,228.35,2,Crédito alto y largo plazo
+227,53,male,3,free,little,little,7865,12,furniture/equipment,51+,highly skilled,655.42,0,"Mayores, crédito pequeño"
+228,22,male,2,own,little,unknown,1478,9,radio/TV,19-25,skilled,164.22,1,"Jóvenes, crédito pequeño"
+229,22,male,2,free,little,little,3149,24,furniture/equipment,19-25,skilled,131.21,1,"Jóvenes, crédito pequeño"
+230,26,male,2,own,little,rich,4210,36,radio/TV,26-35,skilled,116.94,2,Crédito alto y largo plazo
+231,51,male,1,free,quite rich,unknown,2507,9,car,51+,unskilled resident,278.56,0,"Mayores, crédito pequeño"
+232,35,male,2,own,moderate,unknown,2141,12,radio/TV,26-35,skilled,178.42,1,"Jóvenes, crédito pequeño"
+233,25,male,1,own,little,moderate,866,18,radio/TV,19-25,unskilled resident,48.11,1,"Jóvenes, crédito pequeño"
+234,42,male,1,own,little,unknown,1544,4,radio/TV,36-50,unskilled resident,386.0,0,"Mayores, crédito pequeño"
+235,30,male,3,own,little,little,1823,24,radio/TV,26-35,highly skilled,75.96,1,"Jóvenes, crédito pequeño"
+236,23,male,0,own,unknown,moderate,14555,6,car,19-25,unskilled non-resident,2425.83,2,Crédito alto y largo plazo
+237,61,male,1,rent,moderate,moderate,2767,21,business,51+,unskilled resident,131.76,0,"Mayores, crédito pequeño"
+238,35,female,2,own,little,unknown,1291,12,radio/TV,26-35,skilled,107.58,1,"Jóvenes, crédito pequeño"
+239,39,male,2,own,little,little,2522,30,radio/TV,36-50,skilled,84.07,2,Crédito alto y largo plazo
+240,29,female,2,own,unknown,little,915,24,car,26-35,skilled,38.13,1,"Jóvenes, crédito pequeño"
+241,51,male,2,own,little,unknown,1595,6,radio/TV,51+,skilled,265.83,0,"Mayores, crédito pequeño"
+242,24,male,2,free,little,little,4605,48,car,19-25,skilled,95.94,2,Crédito alto y largo plazo
+243,27,female,2,own,little,unknown,1185,12,business,26-35,skilled,98.75,1,"Jóvenes, crédito pequeño"
+244,35,female,1,own,quite rich,unknown,3447,12,education,26-35,unskilled resident,287.25,1,"Jóvenes, crédito pequeño"
+245,25,male,2,own,little,unknown,1258,24,business,19-25,skilled,52.42,1,"Jóvenes, crédito pequeño"
+246,52,male,2,own,little,unknown,717,12,radio/TV,51+,skilled,59.75,0,"Mayores, crédito pequeño"
+247,35,male,2,rent,moderate,unknown,1204,6,car,26-35,skilled,200.67,1,"Jóvenes, crédito pequeño"
+248,26,male,2,own,little,rich,1925,24,furniture/equipment,26-35,skilled,80.21,1,"Jóvenes, crédito pequeño"
+249,22,female,2,rent,little,unknown,433,18,radio/TV,19-25,skilled,24.06,1,"Jóvenes, crédito pequeño"
+250,39,female,1,own,rich,little,666,6,car,36-50,unskilled resident,111.0,1,"Jóvenes, crédito pequeño"
+251,46,female,1,own,little,rich,2251,12,furniture/equipment,36-50,unskilled resident,187.58,0,"Mayores, crédito pequeño"
+252,24,female,2,own,little,moderate,2150,30,car,19-25,skilled,71.67,1,"Jóvenes, crédito pequeño"
+253,35,male,2,own,moderate,unknown,4151,24,furniture/equipment,26-35,skilled,172.96,2,Crédito alto y largo plazo
+254,24,male,2,own,unknown,moderate,2030,9,furniture/equipment,19-25,skilled,225.56,1,"Jóvenes, crédito pequeño"
+255,27,male,1,own,unknown,moderate,7418,60,radio/TV,26-35,unskilled resident,123.63,2,Crédito alto y largo plazo
+256,35,male,1,own,little,unknown,2684,24,radio/TV,26-35,unskilled resident,111.83,1,"Jóvenes, crédito pequeño"
+257,29,male,2,free,little,little,2149,12,radio/TV,26-35,skilled,179.08,1,"Jóvenes, crédito pequeño"
+258,23,female,2,own,moderate,unknown,3812,15,car,19-25,skilled,254.13,1,"Jóvenes, crédito pequeño"
+259,57,female,1,own,moderate,unknown,1154,11,radio/TV,51+,unskilled resident,104.91,0,"Mayores, crédito pequeño"
+260,27,male,2,own,little,little,1657,12,furniture/equipment,26-35,skilled,138.08,1,"Jóvenes, crédito pequeño"
+261,55,female,2,own,little,little,1603,24,radio/TV,51+,skilled,66.79,0,"Mayores, crédito pequeño"
+262,36,male,3,free,little,little,5302,18,car,36-50,highly skilled,294.56,2,Crédito alto y largo plazo
+263,57,female,1,free,little,unknown,2748,12,education,51+,unskilled resident,229.0,0,"Mayores, crédito pequeño"
+264,32,male,1,own,little,unknown,1231,10,car,26-35,unskilled resident,123.1,1,"Jóvenes, crédito pequeño"
+265,37,male,2,own,little,moderate,802,15,radio/TV,36-50,skilled,53.47,1,"Jóvenes, crédito pequeño"
+266,36,male,2,own,unknown,unknown,6304,36,business,36-50,skilled,175.11,2,Crédito alto y largo plazo
+267,38,female,2,own,little,unknown,1533,24,radio/TV,36-50,skilled,63.88,1,"Jóvenes, crédito pequeño"
+268,45,male,3,own,little,little,8978,14,car,36-50,highly skilled,641.29,2,Crédito alto y largo plazo
+269,25,male,2,own,unknown,unknown,999,24,radio/TV,19-25,skilled,41.63,1,"Jóvenes, crédito pequeño"
+270,32,male,2,own,unknown,unknown,2662,18,car,26-35,skilled,147.89,1,"Jóvenes, crédito pequeño"
+271,37,female,2,rent,quite rich,unknown,1402,12,furniture/equipment,36-50,skilled,116.83,1,"Jóvenes, crédito pequeño"
+272,36,male,3,free,unknown,moderate,12169,48,car,36-50,highly skilled,253.52,2,Crédito alto y largo plazo
+273,28,male,2,own,little,moderate,3060,48,radio/TV,26-35,skilled,63.75,2,Crédito alto y largo plazo
+274,34,male,1,own,little,little,11998,30,repairs,26-35,unskilled resident,399.93,2,Crédito alto y largo plazo
+275,32,male,2,own,little,unknown,2697,9,radio/TV,26-35,skilled,299.67,1,"Jóvenes, crédito pequeño"
+276,26,female,2,own,little,unknown,2404,18,radio/TV,26-35,skilled,133.56,1,"Jóvenes, crédito pequeño"
+277,49,male,1,own,unknown,little,1262,12,furniture/equipment,36-50,unskilled resident,105.17,0,"Mayores, crédito pequeño"
+278,32,female,2,own,little,unknown,4611,6,furniture/equipment,26-35,skilled,768.5,1,"Jóvenes, crédito pequeño"
+279,29,male,3,rent,moderate,unknown,1901,24,radio/TV,26-35,highly skilled,79.21,1,"Jóvenes, crédito pequeño"
+280,23,male,2,rent,rich,unknown,3368,15,car,19-25,skilled,224.53,1,"Jóvenes, crédito pequeño"
+281,50,male,2,own,little,unknown,1574,12,furniture/equipment,36-50,skilled,131.17,0,"Mayores, crédito pequeño"
+282,49,male,1,own,unknown,rich,1445,18,radio/TV,36-50,unskilled resident,80.28,0,"Mayores, crédito pequeño"
+283,63,male,2,own,unknown,unknown,1520,15,furniture/equipment,51+,skilled,101.33,0,"Mayores, crédito pequeño"
+284,37,male,2,own,moderate,moderate,3878,24,car,36-50,skilled,161.58,2,Crédito alto y largo plazo
+285,35,female,1,own,little,little,10722,47,car,26-35,unskilled resident,228.13,2,Crédito alto y largo plazo
+286,26,male,2,own,little,little,4788,48,car,26-35,skilled,99.75,2,Crédito alto y largo plazo
+287,31,male,3,free,moderate,moderate,7582,48,vacation/others,26-35,highly skilled,157.96,2,Crédito alto y largo plazo
+288,49,female,2,own,little,moderate,1092,12,radio/TV,36-50,skilled,91.0,0,"Mayores, crédito pequeño"
+289,48,male,2,own,little,little,1024,24,radio/TV,36-50,skilled,42.67,0,"Mayores, crédito pequeño"
+290,26,male,2,own,little,unknown,1076,12,business,26-35,skilled,89.67,1,"Jóvenes, crédito pequeño"
+291,28,male,3,rent,little,moderate,9398,36,car,26-35,highly skilled,261.06,2,Crédito alto y largo plazo
+292,44,female,3,free,little,little,6419,24,car,36-50,highly skilled,267.46,2,Crédito alto y largo plazo
+293,56,male,2,free,little,rich,4796,42,car,51+,skilled,114.19,2,Crédito alto y largo plazo
+294,46,male,3,own,unknown,unknown,7629,48,business,36-50,highly skilled,158.94,2,Crédito alto y largo plazo
+295,26,female,2,own,little,moderate,9960,48,furniture/equipment,26-35,skilled,207.5,2,Crédito alto y largo plazo
+296,20,female,2,rent,unknown,unknown,4675,12,car,19-25,skilled,389.58,1,"Jóvenes, crédito pequeño"
+297,45,male,1,own,unknown,unknown,1287,10,car,36-50,unskilled resident,128.7,0,"Mayores, crédito pequeño"
+298,43,male,2,own,little,unknown,2515,18,furniture/equipment,36-50,skilled,139.72,0,"Mayores, crédito pequeño"
+299,32,male,2,own,rich,moderate,2745,21,furniture/equipment,26-35,skilled,130.71,1,"Jóvenes, crédito pequeño"
+300,54,female,0,own,little,unknown,672,6,car,51+,unskilled non-resident,112.0,0,"Mayores, crédito pequeño"
+301,42,female,2,own,little,moderate,3804,36,radio/TV,36-50,skilled,105.67,2,Crédito alto y largo plazo
+302,37,male,1,own,unknown,rich,1344,24,car,36-50,unskilled resident,56.0,1,"Jóvenes, crédito pequeño"
+303,49,male,2,own,little,little,1038,10,car,36-50,skilled,103.8,0,"Mayores, crédito pequeño"
+304,44,male,2,free,quite rich,unknown,10127,48,car,36-50,skilled,210.98,2,Crédito alto y largo plazo
+305,33,male,2,own,rich,unknown,1543,6,furniture/equipment,26-35,skilled,257.17,1,"Jóvenes, crédito pequeño"
+306,24,female,1,rent,unknown,unknown,4811,30,car,19-25,unskilled resident,160.37,2,Crédito alto y largo plazo
+307,33,male,1,own,moderate,little,727,12,radio/TV,26-35,unskilled resident,60.58,1,"Jóvenes, crédito pequeño"
+308,24,female,2,own,little,moderate,1237,8,furniture/equipment,19-25,skilled,154.63,1,"Jóvenes, crédito pequeño"
+309,22,male,1,rent,little,moderate,276,9,car,19-25,unskilled resident,30.67,1,"Jóvenes, crédito pequeño"
+310,40,male,0,free,unknown,moderate,5381,48,vacation/others,36-50,unskilled non-resident,112.1,2,Crédito alto y largo plazo
+311,25,male,2,own,moderate,unknown,5511,24,furniture/equipment,19-25,skilled,229.63,2,Crédito alto y largo plazo
+312,26,female,2,own,little,rich,3749,24,furniture/equipment,26-35,skilled,156.21,2,Crédito alto y largo plazo
+313,25,male,1,own,little,moderate,685,12,car,19-25,unskilled resident,57.08,1,"Jóvenes, crédito pequeño"
+314,29,male,1,own,unknown,rich,1494,4,car,26-35,unskilled resident,373.5,1,"Jóvenes, crédito pequeño"
+315,31,male,2,own,little,little,2746,36,furniture/equipment,26-35,skilled,76.28,2,Crédito alto y largo plazo
+316,38,male,1,own,little,little,708,12,furniture/equipment,36-50,unskilled resident,59.0,1,"Jóvenes, crédito pequeño"
+317,48,female,1,own,unknown,moderate,4351,24,furniture/equipment,36-50,unskilled resident,181.29,0,"Mayores, crédito pequeño"
+318,32,male,2,own,little,unknown,701,12,education,26-35,skilled,58.42,1,"Jóvenes, crédito pequeño"
+319,27,female,1,own,little,little,3643,15,furniture/equipment,26-35,unskilled resident,242.87,1,"Jóvenes, crédito pequeño"
+320,28,male,3,own,little,moderate,4249,30,car,26-35,highly skilled,141.63,2,Crédito alto y largo plazo
+321,32,male,2,own,little,little,1938,24,radio/TV,26-35,skilled,80.75,1,"Jóvenes, crédito pequeño"
+322,34,male,3,free,little,little,2910,24,car,26-35,highly skilled,121.25,1,"Jóvenes, crédito pequeño"
+323,28,male,2,own,rich,little,2659,18,furniture/equipment,26-35,skilled,147.72,1,"Jóvenes, crédito pequeño"
+324,36,female,2,own,little,unknown,1028,18,car,36-50,skilled,57.11,1,"Jóvenes, crédito pequeño"
+325,39,male,1,own,little,little,3398,8,car,36-50,unskilled resident,424.75,1,"Jóvenes, crédito pequeño"
+326,49,male,2,rent,unknown,unknown,5801,12,furniture/equipment,36-50,skilled,483.42,0,"Mayores, crédito pequeño"
+327,34,female,2,own,rich,unknown,1525,24,car,26-35,skilled,63.54,1,"Jóvenes, crédito pequeño"
+328,31,male,2,own,little,rich,4473,36,radio/TV,26-35,skilled,124.25,2,Crédito alto y largo plazo
+329,28,male,2,own,little,moderate,1068,6,radio/TV,26-35,skilled,178.0,1,"Jóvenes, crédito pequeño"
+330,75,male,3,free,little,little,6615,24,car,51+,highly skilled,275.63,0,"Mayores, crédito pequeño"
+331,30,female,2,own,moderate,unknown,1864,18,education,26-35,skilled,103.56,1,"Jóvenes, crédito pequeño"
+332,24,female,3,own,moderate,moderate,7408,60,car,19-25,highly skilled,123.47,2,Crédito alto y largo plazo
+333,24,female,1,rent,moderate,unknown,11590,48,car,19-25,unskilled resident,241.46,2,Crédito alto y largo plazo
+334,23,male,2,rent,little,little,4110,24,furniture/equipment,19-25,skilled,171.25,2,Crédito alto y largo plazo
+335,44,male,3,rent,little,little,3384,6,furniture/equipment,36-50,highly skilled,564.0,0,"Mayores, crédito pequeño"
+336,23,female,1,own,little,moderate,2101,13,radio/TV,19-25,unskilled resident,161.62,1,"Jóvenes, crédito pequeño"
+337,24,female,2,rent,unknown,little,1275,15,domestic appliances,19-25,skilled,85.0,1,"Jóvenes, crédito pequeño"
+338,28,male,2,own,little,little,4169,24,furniture/equipment,26-35,skilled,173.71,2,Crédito alto y largo plazo
+339,31,male,1,own,little,moderate,1521,10,furniture/equipment,26-35,unskilled resident,152.1,1,"Jóvenes, crédito pequeño"
+340,24,female,2,free,little,moderate,5743,24,education,19-25,skilled,239.29,2,Crédito alto y largo plazo
+341,26,female,1,rent,little,little,3599,21,furniture/equipment,26-35,unskilled resident,171.38,1,"Jóvenes, crédito pequeño"
+342,25,male,2,rent,quite rich,moderate,3213,18,radio/TV,19-25,skilled,178.5,1,"Jóvenes, crédito pequeño"
+343,33,male,3,own,little,moderate,4439,18,business,26-35,highly skilled,246.61,1,"Jóvenes, crédito pequeño"
+344,37,male,1,own,little,rich,3949,10,car,36-50,unskilled resident,394.9,1,"Jóvenes, crédito pequeño"
+345,43,female,1,own,little,unknown,1459,15,radio/TV,36-50,unskilled resident,97.27,0,"Mayores, crédito pequeño"
+346,23,male,2,own,little,moderate,882,13,radio/TV,19-25,skilled,67.85,1,"Jóvenes, crédito pequeño"
+347,23,female,0,rent,quite rich,moderate,3758,24,radio/TV,19-25,unskilled non-resident,156.58,1,"Jóvenes, crédito pequeño"
+348,34,male,1,own,moderate,unknown,1743,6,business,26-35,unskilled resident,290.5,1,"Jóvenes, crédito pequeño"
+349,32,male,2,free,rich,moderate,1136,9,education,26-35,skilled,126.22,1,"Jóvenes, crédito pequeño"
+350,23,female,2,rent,little,unknown,1236,9,domestic appliances,19-25,skilled,137.33,1,"Jóvenes, crédito pequeño"
+351,29,female,2,own,little,moderate,959,9,furniture/equipment,26-35,skilled,106.56,1,"Jóvenes, crédito pequeño"
+352,38,male,3,own,unknown,unknown,3229,18,car,36-50,highly skilled,179.39,1,"Jóvenes, crédito pequeño"
+353,28,male,2,rent,little,little,6199,12,radio/TV,26-35,skilled,516.58,1,"Jóvenes, crédito pequeño"
+354,46,male,2,free,quite rich,unknown,727,10,education,36-50,skilled,72.7,0,"Mayores, crédito pequeño"
+355,23,male,1,own,little,moderate,1246,24,car,19-25,unskilled resident,51.92,1,"Jóvenes, crédito pequeño"
+356,49,male,2,own,unknown,unknown,2331,12,radio/TV,36-50,skilled,194.25,0,"Mayores, crédito pequeño"
+357,26,male,3,own,little,unknown,4463,36,radio/TV,26-35,highly skilled,123.97,2,Crédito alto y largo plazo
+358,28,male,2,own,little,unknown,776,12,radio/TV,26-35,skilled,64.67,1,"Jóvenes, crédito pequeño"
+359,23,female,2,rent,little,little,2406,30,furniture/equipment,19-25,skilled,80.2,1,"Jóvenes, crédito pequeño"
+360,61,male,2,free,unknown,moderate,1239,18,education,51+,skilled,68.83,0,"Mayores, crédito pequeño"
+361,37,male,3,own,unknown,rich,3399,12,radio/TV,36-50,highly skilled,283.25,1,"Jóvenes, crédito pequeño"
+362,36,female,2,own,little,rich,2247,12,car,36-50,skilled,187.25,1,"Jóvenes, crédito pequeño"
+363,21,male,2,rent,little,unknown,1766,6,furniture/equipment,19-25,skilled,294.33,1,"Jóvenes, crédito pequeño"
+364,25,male,0,own,little,little,2473,18,furniture/equipment,19-25,unskilled non-resident,137.39,1,"Jóvenes, crédito pequeño"
+365,36,male,2,own,little,unknown,1542,12,business,36-50,skilled,128.5,1,"Jóvenes, crédito pequeño"
+366,27,male,2,own,little,unknown,3850,18,car,26-35,skilled,213.89,1,"Jóvenes, crédito pequeño"
+367,22,female,2,rent,little,little,3650,18,furniture/equipment,19-25,skilled,202.78,1,"Jóvenes, crédito pequeño"
+368,42,male,2,own,little,little,3446,36,furniture/equipment,36-50,skilled,95.72,2,Crédito alto y largo plazo
+369,40,female,2,rent,little,moderate,3001,18,furniture/equipment,36-50,skilled,166.72,1,"Jóvenes, crédito pequeño"
+370,36,male,2,own,unknown,unknown,3079,36,car,36-50,skilled,85.53,2,Crédito alto y largo plazo
+371,33,male,2,own,little,unknown,6070,18,radio/TV,26-35,skilled,337.22,2,Crédito alto y largo plazo
+372,23,female,2,rent,little,unknown,2146,10,furniture/equipment,19-25,skilled,214.6,1,"Jóvenes, crédito pequeño"
+373,63,male,3,free,unknown,unknown,13756,60,car,51+,highly skilled,229.27,2,Crédito alto y largo plazo
+374,60,female,3,free,moderate,moderate,14782,60,vacation/others,51+,highly skilled,246.37,2,Crédito alto y largo plazo
+375,37,female,2,rent,little,little,7685,48,business,36-50,skilled,160.1,2,Crédito alto y largo plazo
+376,34,male,2,own,little,unknown,2320,18,radio/TV,26-35,skilled,128.89,1,"Jóvenes, crédito pequeño"
+377,36,male,2,free,unknown,unknown,846,7,radio/TV,36-50,skilled,120.86,1,"Jóvenes, crédito pequeño"
+378,57,male,3,free,little,moderate,14318,36,car,51+,highly skilled,397.72,2,Crédito alto y largo plazo
+379,52,female,1,own,moderate,unknown,362,6,car,51+,unskilled resident,60.33,0,"Mayores, crédito pequeño"
+380,39,male,2,own,unknown,little,2212,20,furniture/equipment,36-50,skilled,110.6,1,"Jóvenes, crédito pequeño"
+381,38,female,3,free,little,moderate,12976,18,car,36-50,highly skilled,720.89,2,Crédito alto y largo plazo
+382,25,female,2,rent,unknown,unknown,1283,22,car,19-25,skilled,58.32,1,"Jóvenes, crédito pequeño"
+383,26,male,2,own,little,rich,1330,12,car,26-35,skilled,110.83,1,"Jóvenes, crédito pequeño"
+384,26,male,1,own,moderate,unknown,4272,30,business,26-35,unskilled resident,142.4,2,Crédito alto y largo plazo
+385,25,female,2,own,little,unknown,2238,18,radio/TV,19-25,skilled,124.33,1,"Jóvenes, crédito pequeño"
+386,21,female,2,rent,unknown,unknown,1126,18,radio/TV,19-25,skilled,62.56,1,"Jóvenes, crédito pequeño"
+387,40,male,3,own,little,moderate,7374,18,furniture/equipment,36-50,highly skilled,409.67,2,Crédito alto y largo plazo
+388,27,male,2,own,quite rich,moderate,2326,15,business,26-35,skilled,155.07,1,"Jóvenes, crédito pequeño"
+389,27,female,2,own,little,unknown,1449,9,business,26-35,skilled,161.0,1,"Jóvenes, crédito pequeño"
+390,30,male,3,own,little,unknown,1820,18,car,26-35,highly skilled,101.11,1,"Jóvenes, crédito pequeño"
+391,19,female,1,rent,rich,moderate,983,12,furniture/equipment,19-25,unskilled resident,81.92,1,"Jóvenes, crédito pequeño"
+392,39,male,3,free,little,little,3249,36,car,36-50,highly skilled,90.25,2,Crédito alto y largo plazo
+393,31,female,2,own,little,little,1957,6,radio/TV,26-35,skilled,326.17,1,"Jóvenes, crédito pequeño"
+394,31,male,3,own,little,unknown,2406,9,furniture/equipment,26-35,highly skilled,267.33,1,"Jóvenes, crédito pequeño"
+395,32,male,2,rent,moderate,moderate,11760,39,education,26-35,skilled,301.54,2,Crédito alto y largo plazo
+396,55,female,3,free,little,little,2578,12,furniture/equipment,51+,highly skilled,214.83,0,"Mayores, crédito pequeño"
+397,46,male,2,own,little,little,2348,36,furniture/equipment,36-50,skilled,65.22,2,Crédito alto y largo plazo
+398,46,male,2,rent,little,moderate,1223,12,car,36-50,skilled,101.92,0,"Mayores, crédito pequeño"
+399,43,female,1,own,rich,unknown,1516,24,radio/TV,36-50,unskilled resident,63.17,0,"Mayores, crédito pequeño"
+400,39,male,2,own,little,unknown,1473,18,radio/TV,36-50,skilled,81.83,1,"Jóvenes, crédito pequeño"
+401,28,male,2,own,unknown,moderate,1887,18,business,26-35,skilled,104.83,1,"Jóvenes, crédito pequeño"
+402,27,male,2,own,little,unknown,8648,24,business,26-35,skilled,360.33,2,Crédito alto y largo plazo
+403,27,male,1,own,little,unknown,802,14,car,26-35,unskilled resident,57.29,1,"Jóvenes, crédito pequeño"
+404,43,male,2,own,unknown,moderate,2899,18,car,36-50,skilled,161.06,0,"Mayores, crédito pequeño"
+405,22,male,2,own,little,moderate,2039,24,radio/TV,19-25,skilled,84.96,1,"Jóvenes, crédito pequeño"
+406,43,male,2,own,unknown,unknown,2197,24,car,36-50,skilled,91.54,0,"Mayores, crédito pequeño"
+407,27,male,2,own,little,little,1053,15,radio/TV,26-35,skilled,70.2,1,"Jóvenes, crédito pequeño"
+408,26,male,3,own,quite rich,unknown,3235,24,radio/TV,26-35,highly skilled,134.79,1,"Jóvenes, crédito pequeño"
+409,28,male,2,own,quite rich,rich,939,12,car,26-35,skilled,78.25,1,"Jóvenes, crédito pequeño"
+410,20,female,2,own,little,moderate,1967,24,radio/TV,19-25,skilled,81.96,1,"Jóvenes, crédito pequeño"
+411,35,male,3,own,little,unknown,7253,33,car,26-35,highly skilled,219.79,2,Crédito alto y largo plazo
+412,42,male,3,own,little,unknown,2292,12,business,36-50,highly skilled,191.0,0,"Mayores, crédito pequeño"
+413,40,male,1,rent,quite rich,unknown,1597,10,car,36-50,unskilled resident,159.7,1,"Jóvenes, crédito pequeño"
+414,35,female,2,own,unknown,little,1381,24,car,26-35,skilled,57.54,1,"Jóvenes, crédito pequeño"
+415,35,male,2,own,little,unknown,5842,36,car,26-35,skilled,162.28,2,Crédito alto y largo plazo
+416,33,male,1,own,little,little,2579,12,car,26-35,unskilled resident,214.92,1,"Jóvenes, crédito pequeño"
+417,23,female,2,rent,unknown,little,8471,18,education,19-25,skilled,470.61,2,Crédito alto y largo plazo
+418,31,female,3,own,quite rich,unknown,2782,21,car,26-35,highly skilled,132.48,1,"Jóvenes, crédito pequeño"
+419,33,female,2,own,unknown,moderate,1042,18,car,26-35,skilled,57.89,1,"Jóvenes, crédito pequeño"
+420,20,female,2,rent,rich,unknown,3186,15,car,19-25,skilled,212.4,1,"Jóvenes, crédito pequeño"
+421,30,male,2,own,unknown,moderate,2028,12,car,26-35,skilled,169.0,1,"Jóvenes, crédito pequeño"
+422,47,male,1,own,little,moderate,958,12,car,36-50,unskilled resident,79.83,0,"Mayores, crédito pequeño"
+423,34,male,3,own,moderate,unknown,1591,21,furniture/equipment,26-35,highly skilled,75.76,1,"Jóvenes, crédito pequeño"
+424,25,female,2,own,unknown,moderate,2762,12,furniture/equipment,19-25,skilled,230.17,1,"Jóvenes, crédito pequeño"
+425,21,male,2,rent,little,moderate,2779,18,car,19-25,skilled,154.39,1,"Jóvenes, crédito pequeño"
+426,29,male,2,own,little,unknown,2743,28,radio/TV,26-35,skilled,97.96,2,Crédito alto y largo plazo
+427,46,male,2,own,rich,unknown,1149,18,radio/TV,36-50,skilled,63.83,0,"Mayores, crédito pequeño"
+428,20,male,2,own,little,unknown,1313,9,furniture/equipment,19-25,skilled,145.89,1,"Jóvenes, crédito pequeño"
+429,55,female,0,free,little,little,1190,18,repairs,51+,unskilled non-resident,66.11,0,"Mayores, crédito pequeño"
+430,74,male,1,own,little,unknown,3448,5,business,51+,unskilled resident,689.6,0,"Mayores, crédito pequeño"
+431,29,male,3,own,little,moderate,11328,24,vacation/others,26-35,highly skilled,472.0,2,Crédito alto y largo plazo
+432,36,male,3,free,little,little,1872,6,furniture/equipment,36-50,highly skilled,312.0,1,"Jóvenes, crédito pequeño"
+433,33,male,2,own,little,unknown,2058,24,repairs,26-35,skilled,85.75,1,"Jóvenes, crédito pequeño"
+434,25,male,2,own,little,little,2136,9,furniture/equipment,19-25,skilled,237.33,1,"Jóvenes, crédito pequeño"
+435,25,male,2,own,unknown,moderate,1484,12,radio/TV,19-25,skilled,123.67,1,"Jóvenes, crédito pequeño"
+436,23,male,1,rent,quite rich,unknown,660,6,repairs,19-25,unskilled resident,110.0,1,"Jóvenes, crédito pequeño"
+437,37,female,2,own,rich,unknown,1287,24,car,36-50,skilled,53.63,1,"Jóvenes, crédito pequeño"
+438,65,male,0,own,little,little,3394,42,repairs,51+,unskilled non-resident,80.81,0,"Mayores, crédito pequeño"
+439,26,female,0,own,little,rich,609,12,business,26-35,unskilled non-resident,50.75,1,"Jóvenes, crédito pequeño"
+440,39,male,3,own,little,unknown,1884,12,car,36-50,highly skilled,157.0,1,"Jóvenes, crédito pequeño"
+441,30,female,2,own,little,little,1620,12,furniture/equipment,26-35,skilled,135.0,1,"Jóvenes, crédito pequeño"
+442,29,male,2,own,little,moderate,2629,20,vacation/others,26-35,skilled,131.45,1,"Jóvenes, crédito pequeño"
+443,41,male,1,own,little,unknown,719,12,education,36-50,unskilled resident,59.92,1,"Jóvenes, crédito pequeño"
+444,30,female,3,own,little,moderate,5096,48,furniture/equipment,26-35,highly skilled,106.17,2,Crédito alto y largo plazo
+445,41,female,1,rent,unknown,unknown,1244,9,education,36-50,unskilled resident,138.22,1,"Jóvenes, crédito pequeño"
+446,34,female,2,own,little,little,1842,36,car,26-35,skilled,51.17,2,Crédito alto y largo plazo
+447,35,male,2,own,little,moderate,2576,7,radio/TV,26-35,skilled,368.0,1,"Jóvenes, crédito pequeño"
+448,55,female,3,own,unknown,rich,1424,12,furniture/equipment,51+,highly skilled,118.67,0,"Mayores, crédito pequeño"
+449,61,male,2,own,rich,moderate,1512,15,repairs,51+,skilled,100.8,0,"Mayores, crédito pequeño"
+450,30,male,3,own,unknown,unknown,11054,36,car,26-35,highly skilled,307.06,2,Crédito alto y largo plazo
+451,29,female,2,own,little,unknown,518,6,radio/TV,26-35,skilled,86.33,1,"Jóvenes, crédito pequeño"
+452,34,male,2,own,little,unknown,2759,12,furniture/equipment,26-35,skilled,229.92,1,"Jóvenes, crédito pequeño"
+453,35,male,3,own,little,unknown,2670,24,car,26-35,highly skilled,111.25,1,"Jóvenes, crédito pequeño"
+454,31,male,2,own,little,little,4817,24,car,26-35,skilled,200.71,2,Crédito alto y largo plazo
+455,29,female,3,own,little,unknown,2679,24,car,26-35,highly skilled,111.63,1,"Jóvenes, crédito pequeño"
+456,36,male,2,rent,little,little,3905,11,car,36-50,skilled,355.0,1,"Jóvenes, crédito pequeño"
+457,35,male,2,free,little,little,3386,12,car,26-35,skilled,282.17,1,"Jóvenes, crédito pequeño"
+458,27,female,2,own,little,little,343,6,domestic appliances,26-35,skilled,57.17,1,"Jóvenes, crédito pequeño"
+459,32,male,2,own,little,unknown,4594,18,radio/TV,26-35,skilled,255.22,1,"Jóvenes, crédito pequeño"
+460,37,male,2,own,little,little,3620,36,furniture/equipment,36-50,skilled,100.56,2,Crédito alto y largo plazo
+461,36,male,2,own,little,little,1721,15,car,36-50,skilled,114.73,1,"Jóvenes, crédito pequeño"
+462,34,female,3,rent,little,moderate,3017,12,furniture/equipment,26-35,highly skilled,251.42,1,"Jóvenes, crédito pequeño"
+463,38,male,2,own,unknown,moderate,754,12,education,36-50,skilled,62.83,1,"Jóvenes, crédito pequeño"
+464,34,male,2,own,little,unknown,1950,18,business,26-35,skilled,108.33,1,"Jóvenes, crédito pequeño"
+465,63,male,2,own,little,little,2924,24,car,51+,skilled,121.83,0,"Mayores, crédito pequeño"
+466,29,female,1,rent,little,little,1659,24,radio/TV,26-35,unskilled resident,69.13,1,"Jóvenes, crédito pequeño"
+467,32,male,2,own,unknown,unknown,7238,48,radio/TV,26-35,skilled,150.79,2,Crédito alto y largo plazo
+468,26,female,2,own,little,unknown,2764,33,business,26-35,skilled,83.76,2,Crédito alto y largo plazo
+469,35,male,1,own,little,unknown,4679,24,car,26-35,unskilled resident,194.96,2,Crédito alto y largo plazo
+470,22,male,2,rent,moderate,moderate,3092,24,radio/TV,19-25,skilled,128.83,1,"Jóvenes, crédito pequeño"
+471,23,female,2,own,little,little,448,6,education,19-25,skilled,74.67,1,"Jóvenes, crédito pequeño"
+472,28,male,1,own,little,little,654,9,car,26-35,unskilled resident,72.67,1,"Jóvenes, crédito pequeño"
+473,36,male,3,own,unknown,unknown,1238,6,education,36-50,highly skilled,206.33,1,"Jóvenes, crédito pequeño"
+474,33,male,2,own,little,moderate,1245,18,radio/TV,26-35,skilled,69.17,1,"Jóvenes, crédito pequeño"
+475,26,female,2,rent,little,little,3114,18,furniture/equipment,26-35,skilled,173.0,1,"Jóvenes, crédito pequeño"
+476,24,male,2,own,quite rich,unknown,2569,39,car,19-25,skilled,65.87,2,Crédito alto y largo plazo
+477,25,male,2,own,little,rich,5152,24,radio/TV,19-25,skilled,214.67,2,Crédito alto y largo plazo
+478,39,male,1,own,moderate,moderate,1037,12,business,36-50,unskilled resident,86.42,1,"Jóvenes, crédito pequeño"
+479,44,male,2,own,little,little,1478,15,furniture/equipment,36-50,skilled,98.53,0,"Mayores, crédito pequeño"
+480,23,female,1,own,little,moderate,3573,12,radio/TV,19-25,unskilled resident,297.75,1,"Jóvenes, crédito pequeño"
+481,26,male,2,own,little,moderate,1201,24,car,26-35,skilled,50.04,1,"Jóvenes, crédito pequeño"
+482,57,female,2,rent,rich,little,3622,30,furniture/equipment,51+,skilled,120.73,0,"Mayores, crédito pequeño"
+483,30,female,2,own,rich,unknown,960,15,furniture/equipment,26-35,skilled,64.0,1,"Jóvenes, crédito pequeño"
+484,44,male,2,own,quite rich,unknown,1163,12,car,36-50,skilled,96.92,0,"Mayores, crédito pequeño"
+485,47,male,3,own,little,moderate,1209,6,car,36-50,highly skilled,201.5,0,"Mayores, crédito pequeño"
+486,52,male,2,own,little,unknown,3077,12,radio/TV,51+,skilled,256.42,0,"Mayores, crédito pequeño"
+487,62,female,2,free,little,unknown,3757,24,car,51+,skilled,156.54,0,"Mayores, crédito pequeño"
+488,35,male,1,rent,moderate,unknown,1418,10,car,26-35,unskilled resident,141.8,1,"Jóvenes, crédito pequeño"
+489,26,male,2,rent,little,unknown,3518,6,car,26-35,skilled,586.33,1,"Jóvenes, crédito pequeño"
+490,26,male,2,own,little,unknown,1934,12,radio/TV,26-35,skilled,161.17,1,"Jóvenes, crédito pequeño"
+491,42,female,3,free,little,moderate,8318,27,business,36-50,highly skilled,308.07,2,Crédito alto y largo plazo
+492,27,female,2,own,moderate,unknown,1237,6,radio/TV,26-35,skilled,206.17,1,"Jóvenes, crédito pequeño"
+493,38,male,2,own,unknown,moderate,368,6,radio/TV,36-50,skilled,61.33,1,"Jóvenes, crédito pequeño"
+494,39,male,1,rent,little,little,2122,12,car,36-50,unskilled resident,176.83,1,"Jóvenes, crédito pequeño"
+495,20,male,2,own,unknown,little,2996,24,furniture/equipment,19-25,skilled,124.83,1,"Jóvenes, crédito pequeño"
+496,29,male,3,rent,moderate,moderate,9034,36,furniture/equipment,26-35,highly skilled,250.94,2,Crédito alto y largo plazo
+497,40,male,2,own,little,unknown,1585,24,furniture/equipment,36-50,skilled,66.04,1,"Jóvenes, crédito pequeño"
+498,32,male,1,own,little,moderate,1301,18,radio/TV,26-35,unskilled resident,72.28,1,"Jóvenes, crédito pequeño"
+499,28,male,2,own,moderate,rich,1323,6,car,26-35,skilled,220.5,1,"Jóvenes, crédito pequeño"
+500,27,female,2,own,little,little,3123,24,car,26-35,skilled,130.13,1,"Jóvenes, crédito pequeño"
+501,42,male,2,free,little,little,5493,36,car,36-50,skilled,152.58,2,Crédito alto y largo plazo
+502,49,male,2,own,moderate,rich,1126,9,radio/TV,36-50,skilled,125.11,0,"Mayores, crédito pequeño"
+503,38,male,2,own,moderate,moderate,1216,24,radio/TV,36-50,skilled,50.67,1,"Jóvenes, crédito pequeño"
+504,24,female,2,rent,little,little,1207,24,car,19-25,skilled,50.29,1,"Jóvenes, crédito pequeño"
+505,27,male,1,own,unknown,unknown,1309,10,car,26-35,unskilled resident,130.9,1,"Jóvenes, crédito pequeño"
+506,36,male,2,own,quite rich,rich,2360,15,car,36-50,skilled,157.33,1,"Jóvenes, crédito pequeño"
+507,34,male,3,own,moderate,moderate,6850,15,car,26-35,highly skilled,456.67,2,Crédito alto y largo plazo
+508,28,male,2,own,little,unknown,1413,24,radio/TV,26-35,skilled,58.88,1,"Jóvenes, crédito pequeño"
+509,45,male,3,own,moderate,unknown,8588,39,car,36-50,highly skilled,220.21,2,Crédito alto y largo plazo
+510,26,male,2,own,little,little,759,12,car,26-35,skilled,63.25,1,"Jóvenes, crédito pequeño"
+511,32,male,3,free,little,unknown,4686,36,car,26-35,highly skilled,130.17,2,Crédito alto y largo plazo
+512,26,male,2,rent,little,rich,2687,15,business,26-35,skilled,179.13,1,"Jóvenes, crédito pequeño"
+513,20,male,2,rent,little,moderate,585,12,radio/TV,19-25,skilled,48.75,1,"Jóvenes, crédito pequeño"
+514,54,male,2,own,unknown,unknown,2255,24,car,51+,skilled,93.96,0,"Mayores, crédito pequeño"
+515,37,female,2,own,little,little,609,6,car,36-50,skilled,101.5,1,"Jóvenes, crédito pequeño"
+516,40,male,1,own,little,little,1361,6,car,36-50,unskilled resident,226.83,1,"Jóvenes, crédito pequeño"
+517,23,female,2,rent,little,unknown,7127,36,furniture/equipment,19-25,skilled,197.97,2,Crédito alto y largo plazo
+518,43,male,2,own,moderate,little,1203,6,car,36-50,skilled,200.5,0,"Mayores, crédito pequeño"
+519,36,male,2,free,unknown,unknown,700,6,radio/TV,36-50,skilled,116.67,1,"Jóvenes, crédito pequeño"
+520,44,male,2,free,little,unknown,5507,24,repairs,36-50,skilled,229.46,2,Crédito alto y largo plazo
+521,24,female,2,own,little,little,3190,18,radio/TV,19-25,skilled,177.22,1,"Jóvenes, crédito pequeño"
+522,53,male,2,free,little,little,7119,48,furniture/equipment,51+,skilled,148.31,2,Crédito alto y largo plazo
+523,23,female,2,own,moderate,unknown,3488,24,car,19-25,skilled,145.33,1,"Jóvenes, crédito pequeño"
+524,26,female,1,own,little,moderate,1113,18,radio/TV,26-35,unskilled resident,61.83,1,"Jóvenes, crédito pequeño"
+525,30,male,2,own,little,moderate,7966,26,car,26-35,skilled,306.38,2,Crédito alto y largo plazo
+526,31,female,2,own,moderate,unknown,1532,15,education,26-35,skilled,102.13,1,"Jóvenes, crédito pequeño"
+527,42,male,1,own,little,unknown,1503,4,radio/TV,36-50,unskilled resident,375.75,0,"Mayores, crédito pequeño"
+528,31,male,2,rent,little,little,2302,36,radio/TV,26-35,skilled,63.94,2,Crédito alto y largo plazo
+529,41,male,1,own,little,little,662,6,car,36-50,unskilled resident,110.33,1,"Jóvenes, crédito pequeño"
+530,32,male,2,own,little,moderate,2273,36,education,26-35,skilled,63.14,2,Crédito alto y largo plazo
+531,28,female,2,rent,moderate,moderate,2631,15,car,26-35,skilled,175.4,1,"Jóvenes, crédito pequeño"
+532,41,male,2,rent,little,unknown,1503,12,car,36-50,skilled,125.25,1,"Jóvenes, crédito pequeño"
+533,26,male,2,own,moderate,unknown,1311,24,radio/TV,26-35,skilled,54.63,1,"Jóvenes, crédito pequeño"
+534,25,male,2,own,unknown,unknown,3105,24,radio/TV,19-25,skilled,129.38,1,"Jóvenes, crédito pequeño"
+535,33,male,2,rent,little,rich,2319,21,education,26-35,skilled,110.43,1,"Jóvenes, crédito pequeño"
+536,75,female,3,own,unknown,little,1374,6,car,51+,highly skilled,229.0,0,"Mayores, crédito pequeño"
+537,37,female,2,own,little,moderate,3612,18,furniture/equipment,36-50,skilled,200.67,1,"Jóvenes, crédito pequeño"
+538,42,male,3,free,little,little,7763,48,car,36-50,highly skilled,161.73,2,Crédito alto y largo plazo
+539,45,female,1,own,little,rich,3049,18,furniture/equipment,36-50,unskilled resident,169.39,0,"Mayores, crédito pequeño"
+540,23,male,2,rent,little,moderate,1534,12,radio/TV,19-25,skilled,127.83,1,"Jóvenes, crédito pequeño"
+541,60,male,2,free,little,unknown,2032,24,car,51+,skilled,84.67,0,"Mayores, crédito pequeño"
+542,31,male,2,own,unknown,little,6350,30,furniture/equipment,26-35,skilled,211.67,2,Crédito alto y largo plazo
+543,34,male,1,own,little,rich,2864,18,furniture/equipment,26-35,unskilled resident,159.11,1,"Jóvenes, crédito pequeño"
+544,61,male,1,own,little,unknown,1255,12,car,51+,unskilled resident,104.58,0,"Mayores, crédito pequeño"
+545,43,male,2,free,little,little,1333,24,car,36-50,skilled,55.54,0,"Mayores, crédito pequeño"
+546,37,female,2,own,little,unknown,2022,24,car,36-50,skilled,84.25,1,"Jóvenes, crédito pequeño"
+547,32,male,2,own,little,unknown,1552,24,radio/TV,26-35,skilled,64.67,1,"Jóvenes, crédito pequeño"
+548,24,female,1,own,little,little,626,12,radio/TV,19-25,unskilled resident,52.17,1,"Jóvenes, crédito pequeño"
+549,35,male,2,free,unknown,unknown,8858,48,car,26-35,skilled,184.54,2,Crédito alto y largo plazo
+550,23,female,2,own,unknown,unknown,996,12,repairs,19-25,skilled,83.0,1,"Jóvenes, crédito pequeño"
+551,45,male,1,own,quite rich,unknown,1750,6,radio/TV,36-50,unskilled resident,291.67,0,"Mayores, crédito pequeño"
+552,34,male,2,own,little,little,6999,48,radio/TV,26-35,skilled,145.81,2,Crédito alto y largo plazo
+553,27,male,2,own,moderate,moderate,1995,12,car,26-35,skilled,166.25,1,"Jóvenes, crédito pequeño"
+554,67,female,3,own,little,moderate,1199,9,education,51+,highly skilled,133.22,0,"Mayores, crédito pequeño"
+555,22,male,2,own,little,moderate,1331,12,radio/TV,19-25,skilled,110.92,1,"Jóvenes, crédito pequeño"
+556,28,female,2,own,moderate,moderate,2278,18,car,26-35,skilled,126.56,1,"Jóvenes, crédito pequeño"
+557,29,female,2,own,unknown,unknown,5003,21,car,26-35,skilled,238.24,2,Crédito alto y largo plazo
+558,27,male,2,own,little,little,3552,24,furniture/equipment,26-35,skilled,148.0,1,"Jóvenes, crédito pequeño"
+559,31,male,1,own,little,moderate,1928,18,furniture/equipment,26-35,unskilled resident,107.11,1,"Jóvenes, crédito pequeño"
+560,49,male,2,free,unknown,little,2964,24,car,36-50,skilled,123.5,0,"Mayores, crédito pequeño"
+561,24,male,1,rent,little,little,1546,24,radio/TV,19-25,unskilled resident,64.42,1,"Jóvenes, crédito pequeño"
+562,29,female,2,own,little,rich,683,6,radio/TV,26-35,skilled,113.83,1,"Jóvenes, crédito pequeño"
+563,37,male,2,free,unknown,moderate,12389,36,car,36-50,skilled,344.14,2,Crédito alto y largo plazo
+564,37,male,3,own,unknown,moderate,4712,24,business,36-50,highly skilled,196.33,2,Crédito alto y largo plazo
+565,23,female,2,rent,moderate,moderate,1553,24,radio/TV,19-25,skilled,64.71,1,"Jóvenes, crédito pequeño"
+566,36,male,2,own,little,little,1372,12,car,36-50,skilled,114.33,1,"Jóvenes, crédito pequeño"
+567,34,male,2,own,rich,unknown,2578,24,radio/TV,26-35,skilled,107.42,1,"Jóvenes, crédito pequeño"
+568,41,male,2,own,unknown,moderate,3979,48,radio/TV,36-50,skilled,82.9,2,Crédito alto y largo plazo
+569,31,female,2,own,little,little,6758,48,radio/TV,26-35,skilled,140.79,2,Crédito alto y largo plazo
+570,23,female,1,rent,little,little,3234,24,furniture/equipment,19-25,unskilled resident,134.75,1,"Jóvenes, crédito pequeño"
+571,38,male,2,own,little,unknown,5954,30,radio/TV,36-50,skilled,198.47,2,Crédito alto y largo plazo
+572,26,female,3,rent,unknown,unknown,5433,24,car,26-35,highly skilled,226.38,2,Crédito alto y largo plazo
+573,22,female,1,own,little,little,806,15,business,19-25,unskilled resident,53.73,1,"Jóvenes, crédito pequeño"
+574,27,male,1,own,little,moderate,1082,9,radio/TV,26-35,unskilled resident,120.22,1,"Jóvenes, crédito pequeño"
+575,24,female,2,own,little,unknown,2788,15,furniture/equipment,19-25,skilled,185.87,1,"Jóvenes, crédito pequeño"
+576,27,female,2,own,little,moderate,2930,12,radio/TV,26-35,skilled,244.17,1,"Jóvenes, crédito pequeño"
+577,33,female,2,own,unknown,unknown,1927,24,education,26-35,skilled,80.29,1,"Jóvenes, crédito pequeño"
+578,27,male,2,own,little,moderate,2820,36,car,26-35,skilled,78.33,2,Crédito alto y largo plazo
+579,27,male,1,own,little,unknown,937,24,education,26-35,unskilled resident,39.04,1,"Jóvenes, crédito pequeño"
+580,30,male,2,own,little,moderate,1056,18,car,26-35,skilled,58.67,1,"Jóvenes, crédito pequeño"
+581,49,male,1,own,little,moderate,3124,12,car,36-50,unskilled resident,260.33,0,"Mayores, crédito pequeño"
+582,26,female,2,rent,little,unknown,1388,9,furniture/equipment,26-35,skilled,154.22,1,"Jóvenes, crédito pequeño"
+583,33,male,1,rent,little,moderate,2384,36,repairs,26-35,unskilled resident,66.22,2,Crédito alto y largo plazo
+584,52,female,3,free,unknown,unknown,2133,12,car,51+,highly skilled,177.75,0,"Mayores, crédito pequeño"
+585,20,female,2,rent,little,little,2039,18,furniture/equipment,19-25,skilled,113.28,1,"Jóvenes, crédito pequeño"
+586,36,male,2,rent,little,little,2799,9,car,36-50,skilled,311.0,1,"Jóvenes, crédito pequeño"
+587,21,male,1,own,little,little,1289,12,furniture/equipment,19-25,unskilled resident,107.42,1,"Jóvenes, crédito pequeño"
+588,47,male,1,own,little,little,1217,18,domestic appliances,36-50,unskilled resident,67.61,0,"Mayores, crédito pequeño"
+589,60,male,2,own,little,little,2246,12,furniture/equipment,51+,skilled,187.17,0,"Mayores, crédito pequeño"
+590,58,female,1,own,little,little,385,12,radio/TV,51+,unskilled resident,32.08,0,"Mayores, crédito pequeño"
+591,42,female,2,rent,unknown,moderate,1965,24,car,36-50,skilled,81.88,0,"Mayores, crédito pequeño"
+592,36,female,1,own,rich,unknown,1572,21,business,36-50,unskilled resident,74.86,1,"Jóvenes, crédito pequeño"
+593,20,female,1,rent,little,moderate,2718,24,car,19-25,unskilled resident,113.25,1,"Jóvenes, crédito pequeño"
+594,40,male,3,own,unknown,little,1358,24,vacation/others,36-50,highly skilled,56.58,1,"Jóvenes, crédito pequeño"
+595,32,female,1,own,moderate,moderate,931,6,car,26-35,unskilled resident,155.17,1,"Jóvenes, crédito pequeño"
+596,23,female,2,rent,little,little,1442,24,car,19-25,skilled,60.08,1,"Jóvenes, crédito pequeño"
+597,36,male,1,own,little,moderate,4241,24,business,36-50,unskilled resident,176.71,2,Crédito alto y largo plazo
+598,31,male,2,own,little,unknown,2775,18,car,26-35,skilled,154.17,1,"Jóvenes, crédito pequeño"
+599,32,male,2,free,little,unknown,3863,24,business,26-35,skilled,160.96,2,Crédito alto y largo plazo
+600,45,female,2,own,little,moderate,2329,7,radio/TV,36-50,skilled,332.71,0,"Mayores, crédito pequeño"
+601,30,female,2,own,little,moderate,918,9,furniture/equipment,26-35,skilled,102.0,1,"Jóvenes, crédito pequeño"
+602,34,female,1,free,little,moderate,1837,24,education,26-35,unskilled resident,76.54,1,"Jóvenes, crédito pequeño"
+603,28,female,3,own,little,unknown,3349,36,furniture/equipment,26-35,highly skilled,93.03,2,Crédito alto y largo plazo
+604,23,female,2,own,little,rich,1275,10,furniture/equipment,19-25,skilled,127.5,1,"Jóvenes, crédito pequeño"
+605,22,male,2,own,quite rich,little,2828,24,furniture/equipment,19-25,skilled,117.83,1,"Jóvenes, crédito pequeño"
+606,74,male,3,own,little,unknown,4526,24,business,51+,highly skilled,188.58,0,"Mayores, crédito pequeño"
+607,50,female,2,free,moderate,moderate,2671,36,radio/TV,36-50,skilled,74.19,2,Crédito alto y largo plazo
+608,33,male,2,own,little,unknown,2051,18,radio/TV,26-35,skilled,113.94,1,"Jóvenes, crédito pequeño"
+609,45,male,2,free,unknown,unknown,1300,15,car,36-50,skilled,86.67,0,"Mayores, crédito pequeño"
+610,22,female,2,own,moderate,little,741,12,domestic appliances,19-25,skilled,61.75,1,"Jóvenes, crédito pequeño"
+611,48,female,1,free,moderate,rich,1240,10,car,36-50,unskilled resident,124.0,0,"Mayores, crédito pequeño"
+612,29,female,2,own,rich,little,3357,21,radio/TV,26-35,skilled,159.86,1,"Jóvenes, crédito pequeño"
+613,22,female,2,rent,little,little,3632,24,car,19-25,skilled,151.33,1,"Jóvenes, crédito pequeño"
+614,22,female,2,own,little,unknown,1808,18,furniture/equipment,19-25,skilled,100.44,1,"Jóvenes, crédito pequeño"
+615,48,male,3,own,unknown,moderate,12204,48,business,36-50,highly skilled,254.25,2,Crédito alto y largo plazo
+616,27,male,3,free,unknown,moderate,9157,60,radio/TV,26-35,highly skilled,152.62,2,Crédito alto y largo plazo
+617,37,male,2,rent,little,little,3676,6,car,36-50,skilled,612.67,1,"Jóvenes, crédito pequeño"
+618,21,female,2,rent,moderate,moderate,3441,30,furniture/equipment,19-25,skilled,114.7,2,Crédito alto y largo plazo
+619,49,male,1,own,little,unknown,640,12,car,36-50,unskilled resident,53.33,0,"Mayores, crédito pequeño"
+620,27,male,2,own,little,moderate,3652,21,business,26-35,skilled,173.9,1,"Jóvenes, crédito pequeño"
+621,32,male,2,own,little,unknown,1530,18,car,26-35,skilled,85.0,1,"Jóvenes, crédito pequeño"
+622,38,male,2,own,unknown,unknown,3914,48,business,36-50,skilled,81.54,2,Crédito alto y largo plazo
+623,22,female,2,rent,little,little,1858,12,furniture/equipment,19-25,skilled,154.83,1,"Jóvenes, crédito pequeño"
+624,65,male,2,free,little,little,2600,18,radio/TV,51+,skilled,144.44,0,"Mayores, crédito pequeño"
+625,35,male,2,own,unknown,unknown,1979,15,radio/TV,26-35,skilled,131.93,1,"Jóvenes, crédito pequeño"
+626,41,male,2,own,little,rich,2116,6,furniture/equipment,36-50,skilled,352.67,0,"Mayores, crédito pequeño"
+627,29,male,2,own,moderate,moderate,1437,9,car,26-35,skilled,159.67,1,"Jóvenes, crédito pequeño"
+628,36,male,2,own,quite rich,unknown,4042,42,furniture/equipment,36-50,skilled,96.24,2,Crédito alto y largo plazo
+629,64,male,1,own,unknown,unknown,3832,9,education,51+,unskilled resident,425.78,0,"Mayores, crédito pequeño"
+630,28,female,2,own,little,little,3660,24,radio/TV,26-35,skilled,152.5,2,Crédito alto y largo plazo
+631,44,male,2,own,little,little,1553,18,furniture/equipment,36-50,skilled,86.28,0,"Mayores, crédito pequeño"
+632,23,male,2,own,unknown,moderate,1444,15,radio/TV,19-25,skilled,96.27,1,"Jóvenes, crédito pequeño"
+633,19,female,2,rent,little,unknown,1980,9,furniture/equipment,19-25,skilled,220.0,1,"Jóvenes, crédito pequeño"
+634,25,female,1,own,little,moderate,1355,24,car,19-25,unskilled resident,56.46,1,"Jóvenes, crédito pequeño"
+635,47,male,2,own,little,unknown,1393,12,education,36-50,skilled,116.08,0,"Mayores, crédito pequeño"
+636,28,female,2,own,quite rich,unknown,1376,24,radio/TV,26-35,skilled,57.33,1,"Jóvenes, crédito pequeño"
+637,21,male,2,own,little,unknown,15653,60,radio/TV,19-25,skilled,260.88,2,Crédito alto y largo plazo
+638,34,female,2,own,little,unknown,1493,12,radio/TV,26-35,skilled,124.42,1,"Jóvenes, crédito pequeño"
+639,26,male,2,own,little,little,4370,42,radio/TV,26-35,skilled,104.05,2,Crédito alto y largo plazo
+640,27,female,0,own,little,little,750,18,education,26-35,unskilled non-resident,41.67,1,"Jóvenes, crédito pequeño"
+641,38,male,1,own,little,moderate,1308,15,repairs,36-50,unskilled resident,87.2,1,"Jóvenes, crédito pequeño"
+642,40,male,3,own,moderate,unknown,4623,15,education,36-50,highly skilled,308.2,1,"Jóvenes, crédito pequeño"
+643,33,male,2,own,little,unknown,1851,24,radio/TV,26-35,skilled,77.13,1,"Jóvenes, crédito pequeño"
+644,32,male,3,own,little,little,1880,18,radio/TV,26-35,highly skilled,104.44,1,"Jóvenes, crédito pequeño"
+645,27,male,2,rent,unknown,unknown,7980,36,business,26-35,skilled,221.67,2,Crédito alto y largo plazo
+646,32,male,2,own,little,little,4583,30,furniture/equipment,26-35,skilled,152.77,2,Crédito alto y largo plazo
+647,26,female,2,own,quite rich,unknown,1386,12,car,26-35,skilled,115.5,1,"Jóvenes, crédito pequeño"
+648,38,male,2,free,little,rich,947,24,car,36-50,skilled,39.46,1,"Jóvenes, crédito pequeño"
+649,40,male,1,rent,little,little,684,12,education,36-50,unskilled resident,57.0,1,"Jóvenes, crédito pequeño"
+650,50,male,3,free,little,little,7476,48,education,36-50,highly skilled,155.75,2,Crédito alto y largo plazo
+651,37,male,1,own,little,moderate,1922,12,furniture/equipment,36-50,unskilled resident,160.17,1,"Jóvenes, crédito pequeño"
+652,45,male,2,own,little,little,2303,24,car,36-50,skilled,95.96,0,"Mayores, crédito pequeño"
+653,42,male,3,own,moderate,moderate,8086,36,car,36-50,highly skilled,224.61,2,Crédito alto y largo plazo
+654,35,male,2,own,little,unknown,2346,24,car,26-35,skilled,97.75,1,"Jóvenes, crédito pequeño"
+655,22,male,2,free,little,little,3973,14,car,19-25,skilled,283.79,1,"Jóvenes, crédito pequeño"
+656,41,male,1,own,little,moderate,888,12,car,36-50,unskilled resident,74.0,1,"Jóvenes, crédito pequeño"
+657,37,male,2,own,unknown,unknown,10222,48,radio/TV,36-50,skilled,212.96,2,Crédito alto y largo plazo
+658,28,female,2,own,little,moderate,4221,30,business,26-35,skilled,140.7,2,Crédito alto y largo plazo
+659,41,male,2,own,little,moderate,6361,18,furniture/equipment,36-50,skilled,353.39,2,Crédito alto y largo plazo
+660,23,male,2,rent,little,rich,1297,12,radio/TV,19-25,skilled,108.08,1,"Jóvenes, crédito pequeño"
+661,23,male,2,own,unknown,little,900,12,car,19-25,skilled,75.0,1,"Jóvenes, crédito pequeño"
+662,50,male,2,own,little,unknown,2241,21,furniture/equipment,36-50,skilled,106.71,0,"Mayores, crédito pequeño"
+663,35,male,3,own,little,moderate,1050,6,furniture/equipment,26-35,highly skilled,175.0,1,"Jóvenes, crédito pequeño"
+664,50,female,1,own,little,rich,1047,6,education,36-50,unskilled resident,174.5,0,"Mayores, crédito pequeño"
+665,27,male,3,own,little,unknown,6314,24,vacation/others,26-35,highly skilled,263.08,2,Crédito alto y largo plazo
+666,34,male,2,own,rich,moderate,3496,30,furniture/equipment,26-35,skilled,116.53,2,Crédito alto y largo plazo
+667,27,female,2,own,little,unknown,3609,48,business,26-35,skilled,75.19,2,Crédito alto y largo plazo
+668,43,male,2,rent,little,little,4843,12,car,36-50,skilled,403.58,0,"Mayores, crédito pequeño"
+669,47,male,2,own,little,rich,3017,30,radio/TV,36-50,skilled,100.57,2,Crédito alto y largo plazo
+670,27,male,1,own,moderate,unknown,4139,24,business,26-35,unskilled resident,172.46,2,Crédito alto y largo plazo
+671,31,male,2,own,moderate,unknown,5742,36,business,26-35,skilled,159.5,2,Crédito alto y largo plazo
+672,42,male,3,own,little,unknown,10366,60,car,36-50,highly skilled,172.77,2,Crédito alto y largo plazo
+673,24,male,2,own,quite rich,unknown,2080,6,car,19-25,skilled,346.67,1,"Jóvenes, crédito pequeño"
+674,41,male,1,own,quite rich,unknown,2580,21,business,36-50,unskilled resident,122.86,0,"Mayores, crédito pequeño"
+675,26,female,3,rent,little,unknown,4530,30,radio/TV,26-35,highly skilled,151.0,2,Crédito alto y largo plazo
+676,33,male,2,own,little,unknown,5150,24,furniture/equipment,26-35,skilled,214.58,2,Crédito alto y largo plazo
+677,24,male,2,own,moderate,moderate,5595,72,radio/TV,19-25,skilled,77.71,2,Crédito alto y largo plazo
+678,64,male,1,rent,little,little,2384,24,radio/TV,51+,unskilled resident,99.33,0,"Mayores, crédito pequeño"
+679,26,female,2,own,little,unknown,1453,18,radio/TV,26-35,skilled,80.72,1,"Jóvenes, crédito pequeño"
+680,56,female,2,own,little,unknown,1538,6,education,51+,skilled,256.33,0,"Mayores, crédito pequeño"
+681,37,male,2,free,unknown,unknown,2279,12,radio/TV,36-50,skilled,189.92,1,"Jóvenes, crédito pequeño"
+682,33,male,2,own,little,unknown,1478,15,radio/TV,26-35,skilled,98.53,1,"Jóvenes, crédito pequeño"
+683,47,male,2,free,little,unknown,5103,24,radio/TV,36-50,skilled,212.63,2,Crédito alto y largo plazo
+684,31,male,1,own,moderate,moderate,9857,36,business,26-35,unskilled resident,273.81,2,Crédito alto y largo plazo
+685,34,male,2,free,unknown,unknown,6527,60,car,26-35,skilled,108.78,2,Crédito alto y largo plazo
+686,27,male,2,own,unknown,rich,1347,10,radio/TV,26-35,skilled,134.7,1,"Jóvenes, crédito pequeño"
+687,30,male,2,free,moderate,moderate,2862,36,car,26-35,skilled,79.5,2,Crédito alto y largo plazo
+688,35,male,2,own,moderate,unknown,2753,9,radio/TV,26-35,skilled,305.89,1,"Jóvenes, crédito pequeño"
+689,31,male,2,own,rich,little,3651,12,car,26-35,skilled,304.25,1,"Jóvenes, crédito pequeño"
+690,25,male,2,own,little,little,975,15,furniture/equipment,19-25,skilled,65.0,1,"Jóvenes, crédito pequeño"
+691,25,female,1,own,moderate,moderate,2631,15,repairs,19-25,unskilled resident,175.4,1,"Jóvenes, crédito pequeño"
+692,29,male,2,own,moderate,moderate,2896,24,radio/TV,26-35,skilled,120.67,1,"Jóvenes, crédito pequeño"
+693,44,male,1,own,unknown,little,4716,6,car,36-50,unskilled resident,786.0,0,"Mayores, crédito pequeño"
+694,28,male,2,own,little,unknown,2284,24,radio/TV,26-35,skilled,95.17,1,"Jóvenes, crédito pequeño"
+695,50,male,2,rent,quite rich,unknown,1236,6,car,36-50,skilled,206.0,0,"Mayores, crédito pequeño"
+696,29,male,2,own,little,moderate,1103,12,radio/TV,26-35,skilled,91.92,1,"Jóvenes, crédito pequeño"
+697,38,female,0,own,little,unknown,926,12,car,36-50,unskilled non-resident,77.17,1,"Jóvenes, crédito pequeño"
+698,24,male,2,own,little,unknown,1800,18,radio/TV,19-25,skilled,100.0,1,"Jóvenes, crédito pequeño"
+699,40,male,3,rent,little,rich,1905,15,education,36-50,highly skilled,127.0,1,"Jóvenes, crédito pequeño"
+700,29,female,1,rent,quite rich,unknown,1123,12,furniture/equipment,26-35,unskilled resident,93.58,1,"Jóvenes, crédito pequeño"
+701,46,male,2,free,little,little,6331,48,car,36-50,skilled,131.9,2,Crédito alto y largo plazo
+702,47,female,2,free,moderate,rich,1377,24,radio/TV,36-50,skilled,57.38,0,"Mayores, crédito pequeño"
+703,41,male,2,own,moderate,moderate,2503,30,business,36-50,skilled,83.43,2,Crédito alto y largo plazo
+704,32,female,2,own,little,moderate,2528,27,business,26-35,skilled,93.63,1,"Jóvenes, crédito pequeño"
+705,35,female,2,free,quite rich,unknown,5324,15,car,26-35,skilled,354.93,1,"Jóvenes, crédito pequeño"
+706,24,male,2,own,moderate,moderate,6560,48,car,19-25,skilled,136.67,2,Crédito alto y largo plazo
+707,25,female,2,rent,little,moderate,2969,12,furniture/equipment,19-25,skilled,247.42,1,"Jóvenes, crédito pequeño"
+708,25,female,2,own,little,moderate,1206,9,radio/TV,19-25,skilled,134.0,1,"Jóvenes, crédito pequeño"
+709,37,male,1,own,little,moderate,2118,9,radio/TV,36-50,unskilled resident,235.33,1,"Jóvenes, crédito pequeño"
+710,32,male,3,own,quite rich,unknown,629,18,radio/TV,26-35,highly skilled,34.94,1,"Jóvenes, crédito pequeño"
+711,35,female,2,free,little,little,1198,6,education,26-35,skilled,199.67,1,"Jóvenes, crédito pequeño"
+712,46,male,3,own,unknown,unknown,2476,21,car,36-50,highly skilled,117.9,0,"Mayores, crédito pequeño"
+713,25,male,1,own,little,little,1138,9,radio/TV,19-25,unskilled resident,126.44,1,"Jóvenes, crédito pequeño"
+714,27,male,3,own,little,moderate,14027,60,car,26-35,highly skilled,233.78,2,Crédito alto y largo plazo
+715,63,male,2,own,unknown,unknown,7596,30,car,51+,skilled,253.2,0,"Mayores, crédito pequeño"
+716,40,male,2,own,unknown,unknown,3077,30,radio/TV,36-50,skilled,102.57,2,Crédito alto y largo plazo
+717,32,male,3,free,little,unknown,1505,18,radio/TV,26-35,highly skilled,83.61,1,"Jóvenes, crédito pequeño"
+718,31,male,2,own,unknown,rich,3148,24,radio/TV,26-35,skilled,131.17,1,"Jóvenes, crédito pequeño"
+719,31,male,2,own,moderate,moderate,6148,20,car,26-35,skilled,307.4,2,Crédito alto y largo plazo
+720,34,male,3,own,little,rich,1337,9,radio/TV,26-35,highly skilled,148.56,1,"Jóvenes, crédito pequeño"
+721,24,female,2,rent,rich,moderate,433,6,education,19-25,skilled,72.17,1,"Jóvenes, crédito pequeño"
+722,24,female,1,own,little,little,1228,12,car,19-25,unskilled resident,102.33,1,"Jóvenes, crédito pequeño"
+723,66,female,1,own,quite rich,moderate,790,9,radio/TV,51+,unskilled resident,87.78,0,"Mayores, crédito pequeño"
+724,21,female,2,rent,little,unknown,2570,27,car,19-25,skilled,95.19,1,"Jóvenes, crédito pequeño"
+725,41,female,1,own,rich,unknown,250,6,car,36-50,unskilled resident,41.67,1,"Jóvenes, crédito pequeño"
+726,47,male,1,own,quite rich,unknown,1316,15,radio/TV,36-50,unskilled resident,87.73,0,"Mayores, crédito pequeño"
+727,25,female,2,rent,little,little,1882,18,radio/TV,19-25,skilled,104.56,1,"Jóvenes, crédito pequeño"
+728,59,female,2,rent,little,moderate,6416,48,business,51+,skilled,133.67,2,Crédito alto y largo plazo
+729,36,male,2,own,rich,rich,1275,24,business,36-50,skilled,53.13,1,"Jóvenes, crédito pequeño"
+730,33,male,2,own,little,moderate,6403,24,radio/TV,26-35,skilled,266.79,2,Crédito alto y largo plazo
+731,21,male,1,rent,little,little,1987,24,radio/TV,19-25,unskilled resident,82.79,1,"Jóvenes, crédito pequeño"
+732,44,female,1,own,little,moderate,760,8,radio/TV,36-50,unskilled resident,95.0,0,"Mayores, crédito pequeño"
+733,28,female,2,rent,rich,unknown,2603,24,car,26-35,skilled,108.46,1,"Jóvenes, crédito pequeño"
+734,37,female,2,own,little,unknown,3380,4,car,36-50,skilled,845.0,1,"Jóvenes, crédito pequeño"
+735,29,female,0,own,unknown,moderate,3990,36,domestic appliances,26-35,unskilled non-resident,110.83,2,Crédito alto y largo plazo
+736,23,female,3,rent,little,moderate,11560,24,car,19-25,highly skilled,481.67,2,Crédito alto y largo plazo
+737,35,male,1,own,moderate,little,4380,18,car,26-35,unskilled resident,243.33,1,"Jóvenes, crédito pequeño"
+738,45,male,3,own,little,unknown,6761,6,car,36-50,highly skilled,1126.83,0,"Mayores, crédito pequeño"
+739,26,female,1,rent,moderate,moderate,4280,30,business,26-35,unskilled resident,142.67,2,Crédito alto y largo plazo
+740,32,male,2,own,moderate,little,2325,24,car,26-35,skilled,96.88,1,"Jóvenes, crédito pequeño"
+741,23,male,1,own,little,moderate,1048,10,radio/TV,19-25,unskilled resident,104.8,1,"Jóvenes, crédito pequeño"
+742,41,male,2,own,unknown,unknown,3160,21,radio/TV,36-50,skilled,150.48,0,"Mayores, crédito pequeño"
+743,22,male,2,own,quite rich,little,2483,24,furniture/equipment,19-25,skilled,103.46,1,"Jóvenes, crédito pequeño"
+744,30,male,3,own,unknown,little,14179,39,furniture/equipment,26-35,highly skilled,363.56,2,Crédito alto y largo plazo
+745,28,male,1,own,little,little,1797,13,business,26-35,unskilled resident,138.23,1,"Jóvenes, crédito pequeño"
+746,23,female,2,rent,little,little,2511,15,car,19-25,skilled,167.4,1,"Jóvenes, crédito pequeño"
+747,37,female,1,own,little,little,1274,12,car,36-50,unskilled resident,106.17,1,"Jóvenes, crédito pequeño"
+748,26,male,2,own,unknown,unknown,5248,21,car,26-35,skilled,249.9,2,Crédito alto y largo plazo
+749,33,male,2,own,little,unknown,3029,15,car,26-35,skilled,201.93,1,"Jóvenes, crédito pequeño"
+750,49,female,2,own,little,little,428,6,furniture/equipment,36-50,skilled,71.33,0,"Mayores, crédito pequeño"
+751,23,female,1,own,little,little,976,18,car,19-25,unskilled resident,54.22,1,"Jóvenes, crédito pequeño"
+752,23,female,1,rent,moderate,moderate,841,12,business,19-25,unskilled resident,70.08,1,"Jóvenes, crédito pequeño"
+753,25,female,2,own,little,unknown,5771,30,radio/TV,19-25,skilled,192.37,2,Crédito alto y largo plazo
+754,55,male,2,free,rich,unknown,1555,12,repairs,51+,skilled,129.58,0,"Mayores, crédito pequeño"
+755,32,female,2,rent,unknown,little,1285,24,car,26-35,skilled,53.54,1,"Jóvenes, crédito pequeño"
+756,74,male,0,own,little,rich,1299,6,car,51+,unskilled non-resident,216.5,0,"Mayores, crédito pequeño"
+757,39,male,2,free,unknown,rich,1271,15,radio/TV,36-50,skilled,84.73,1,"Jóvenes, crédito pequeño"
+758,31,male,2,own,little,unknown,1393,24,car,26-35,skilled,58.04,1,"Jóvenes, crédito pequeño"
+759,35,male,2,own,little,little,691,12,car,26-35,skilled,57.58,1,"Jóvenes, crédito pequeño"
+760,59,female,2,own,unknown,unknown,5045,15,car,51+,skilled,336.33,0,"Mayores, crédito pequeño"
+761,24,female,2,rent,little,little,2124,18,furniture/equipment,19-25,skilled,118.0,1,"Jóvenes, crédito pequeño"
+762,24,male,1,own,little,little,2214,12,radio/TV,19-25,unskilled resident,184.5,1,"Jóvenes, crédito pequeño"
+763,30,male,3,free,unknown,unknown,12680,21,car,26-35,highly skilled,603.81,2,Crédito alto y largo plazo
+764,27,male,2,own,moderate,unknown,2463,24,car,26-35,skilled,102.63,1,"Jóvenes, crédito pequeño"
+765,40,male,1,own,little,moderate,1155,12,radio/TV,36-50,unskilled resident,96.25,1,"Jóvenes, crédito pequeño"
+766,31,male,1,own,little,little,3108,30,furniture/equipment,26-35,unskilled resident,103.6,2,Crédito alto y largo plazo
+767,31,female,2,rent,unknown,unknown,2901,10,car,26-35,skilled,290.1,1,"Jóvenes, crédito pequeño"
+768,28,male,2,rent,little,moderate,3617,12,furniture/equipment,26-35,skilled,301.42,1,"Jóvenes, crédito pequeño"
+769,63,male,1,own,little,unknown,1655,12,radio/TV,51+,unskilled resident,137.92,0,"Mayores, crédito pequeño"
+770,26,female,2,rent,unknown,little,2812,24,car,26-35,skilled,117.17,1,"Jóvenes, crédito pequeño"
+771,25,female,3,own,little,little,8065,36,education,19-25,highly skilled,224.03,2,Crédito alto y largo plazo
+772,36,male,3,own,little,unknown,3275,21,car,36-50,highly skilled,155.95,1,"Jóvenes, crédito pequeño"
+773,52,male,2,own,moderate,unknown,2223,24,radio/TV,51+,skilled,92.63,0,"Mayores, crédito pequeño"
+774,66,male,0,free,quite rich,rich,1480,12,car,51+,unskilled non-resident,123.33,0,"Mayores, crédito pequeño"
+775,25,female,2,rent,unknown,little,1371,24,car,19-25,skilled,57.13,1,"Jóvenes, crédito pequeño"
+776,37,male,2,own,little,unknown,3535,36,car,36-50,skilled,98.19,2,Crédito alto y largo plazo
+777,25,female,2,own,little,little,3509,18,radio/TV,19-25,skilled,194.94,1,"Jóvenes, crédito pequeño"
+778,38,male,3,own,rich,unknown,5711,36,car,36-50,highly skilled,158.64,2,Crédito alto y largo plazo
+779,67,female,2,own,little,moderate,3872,18,repairs,51+,skilled,215.11,0,"Mayores, crédito pequeño"
+780,25,male,2,own,little,moderate,4933,39,radio/TV,19-25,skilled,126.49,2,Crédito alto y largo plazo
+781,60,male,2,own,rich,unknown,1940,24,car,51+,skilled,80.83,0,"Mayores, crédito pequeño"
+782,31,male,1,own,little,moderate,1410,12,education,26-35,unskilled resident,117.5,1,"Jóvenes, crédito pequeño"
+783,23,female,1,own,moderate,moderate,836,12,car,19-25,unskilled resident,69.67,1,"Jóvenes, crédito pequeño"
+784,60,male,3,own,unknown,moderate,6468,20,car,51+,highly skilled,323.4,0,"Mayores, crédito pequeño"
+785,35,male,1,own,rich,moderate,1941,18,business,26-35,unskilled resident,107.83,1,"Jóvenes, crédito pequeño"
+786,40,male,2,own,quite rich,unknown,2675,22,radio/TV,36-50,skilled,121.59,1,"Jóvenes, crédito pequeño"
+787,38,male,2,own,unknown,unknown,2751,48,car,36-50,skilled,57.31,2,Crédito alto y largo plazo
+788,50,male,2,free,little,moderate,6224,48,education,36-50,skilled,129.67,2,Crédito alto y largo plazo
+789,27,male,2,own,little,little,5998,40,education,26-35,skilled,149.95,2,Crédito alto y largo plazo
+790,39,female,2,own,little,moderate,1188,21,business,36-50,skilled,56.57,1,"Jóvenes, crédito pequeño"
+791,41,male,3,own,unknown,unknown,6313,24,car,36-50,highly skilled,263.04,2,Crédito alto y largo plazo
+792,27,male,2,own,unknown,unknown,1221,6,furniture/equipment,26-35,skilled,203.5,1,"Jóvenes, crédito pequeño"
+793,51,male,2,free,little,rich,2892,24,furniture/equipment,51+,skilled,120.5,0,"Mayores, crédito pequeño"
+794,32,male,2,rent,quite rich,unknown,3062,24,furniture/equipment,26-35,skilled,127.58,1,"Jóvenes, crédito pequeño"
+795,22,female,2,rent,moderate,unknown,2301,9,furniture/equipment,19-25,skilled,255.67,1,"Jóvenes, crédito pequeño"
+796,51,male,2,free,unknown,little,7511,18,car,51+,skilled,417.28,0,"Mayores, crédito pequeño"
+797,22,female,1,rent,little,unknown,1258,12,furniture/equipment,19-25,unskilled resident,104.83,1,"Jóvenes, crédito pequeño"
+798,54,male,2,own,unknown,unknown,717,24,car,51+,skilled,29.88,0,"Mayores, crédito pequeño"
+799,35,male,0,own,unknown,moderate,1549,9,car,26-35,unskilled non-resident,172.11,1,"Jóvenes, crédito pequeño"
+800,54,male,2,free,little,unknown,1597,24,education,51+,skilled,66.54,0,"Mayores, crédito pequeño"
+801,48,female,1,rent,little,moderate,1795,18,radio/TV,36-50,unskilled resident,99.72,0,"Mayores, crédito pequeño"
+802,24,female,2,own,little,little,4272,20,furniture/equipment,19-25,skilled,213.6,1,"Jóvenes, crédito pequeño"
+803,35,male,2,own,unknown,unknown,976,12,radio/TV,26-35,skilled,81.33,1,"Jóvenes, crédito pequeño"
+804,24,female,0,rent,unknown,moderate,7472,12,car,19-25,unskilled non-resident,622.67,1,"Jóvenes, crédito pequeño"
+805,24,male,2,own,little,little,9271,36,car,19-25,skilled,257.53,2,Crédito alto y largo plazo
+806,26,male,1,own,little,moderate,590,6,radio/TV,26-35,unskilled resident,98.33,1,"Jóvenes, crédito pequeño"
+807,65,male,2,own,unknown,unknown,930,12,radio/TV,51+,skilled,77.5,0,"Mayores, crédito pequeño"
+808,55,male,3,free,little,moderate,9283,42,car,51+,highly skilled,221.02,2,Crédito alto y largo plazo
+809,26,female,0,rent,little,moderate,1778,15,car,26-35,unskilled non-resident,118.53,1,"Jóvenes, crédito pequeño"
+810,26,male,2,own,little,moderate,907,8,business,26-35,skilled,113.38,1,"Jóvenes, crédito pequeño"
+811,28,male,1,own,little,moderate,484,6,radio/TV,26-35,unskilled resident,80.67,1,"Jóvenes, crédito pequeño"
+812,24,male,2,own,little,little,9629,36,car,19-25,skilled,267.47,2,Crédito alto y largo plazo
+813,54,male,2,own,little,little,3051,48,domestic appliances,51+,skilled,63.56,2,Crédito alto y largo plazo
+814,46,male,2,free,little,little,3931,48,car,36-50,skilled,81.9,2,Crédito alto y largo plazo
+815,54,female,2,rent,little,moderate,7432,36,car,51+,skilled,206.44,2,Crédito alto y largo plazo
+816,62,male,2,own,quite rich,unknown,1338,6,domestic appliances,51+,skilled,223.0,0,"Mayores, crédito pequeño"
+817,24,female,2,rent,little,unknown,1554,6,radio/TV,19-25,skilled,259.0,1,"Jóvenes, crédito pequeño"
+818,43,male,3,own,little,little,15857,36,vacation/others,36-50,highly skilled,440.47,2,Crédito alto y largo plazo
+819,26,male,2,own,little,little,1345,18,radio/TV,26-35,skilled,74.72,1,"Jóvenes, crédito pequeño"
+820,27,male,2,own,little,unknown,1101,12,car,26-35,skilled,91.75,1,"Jóvenes, crédito pequeño"
+821,24,male,2,own,little,rich,3016,12,radio/TV,19-25,skilled,251.33,1,"Jóvenes, crédito pequeño"
+822,41,male,2,own,little,little,2712,36,furniture/equipment,36-50,skilled,75.33,2,Crédito alto y largo plazo
+823,47,male,1,own,little,little,731,8,car,36-50,unskilled resident,91.38,0,"Mayores, crédito pequeño"
+824,35,male,3,own,little,unknown,3780,18,furniture/equipment,26-35,highly skilled,210.0,1,"Jóvenes, crédito pequeño"
+825,30,male,2,own,little,little,1602,21,car,26-35,skilled,76.29,1,"Jóvenes, crédito pequeño"
+826,33,female,2,rent,little,little,3966,18,car,26-35,skilled,220.33,1,"Jóvenes, crédito pequeño"
+827,36,male,2,own,little,unknown,4165,18,business,36-50,skilled,231.39,1,"Jóvenes, crédito pequeño"
+828,47,male,2,free,unknown,little,8335,36,car,36-50,skilled,231.53,2,Crédito alto y largo plazo
+829,38,male,2,free,unknown,moderate,6681,48,business,36-50,skilled,139.19,2,Crédito alto y largo plazo
+830,44,male,2,own,quite rich,unknown,2375,24,business,36-50,skilled,98.96,0,"Mayores, crédito pequeño"
+831,23,female,2,rent,little,little,1216,18,car,19-25,skilled,67.56,1,"Jóvenes, crédito pequeño"
+832,29,male,2,rent,little,little,11816,45,business,26-35,skilled,262.58,2,Crédito alto y largo plazo
+833,42,female,2,own,unknown,moderate,5084,24,radio/TV,36-50,skilled,211.83,2,Crédito alto y largo plazo
+834,25,female,1,own,little,rich,2327,15,radio/TV,19-25,unskilled resident,155.13,1,"Jóvenes, crédito pequeño"
+835,48,male,2,own,little,little,1082,12,car,36-50,skilled,90.17,0,"Mayores, crédito pequeño"
+836,21,female,2,own,unknown,unknown,886,12,radio/TV,19-25,skilled,73.83,1,"Jóvenes, crédito pequeño"
+837,23,female,1,rent,little,unknown,601,4,furniture/equipment,19-25,unskilled resident,150.25,1,"Jóvenes, crédito pequeño"
+838,63,male,2,own,little,little,2957,24,car,51+,skilled,123.21,0,"Mayores, crédito pequeño"
+839,46,male,2,own,little,unknown,2611,24,radio/TV,36-50,skilled,108.79,0,"Mayores, crédito pequeño"
+840,29,male,2,own,little,little,5179,36,furniture/equipment,26-35,skilled,143.86,2,Crédito alto y largo plazo
+841,28,male,1,own,little,unknown,2993,21,car,26-35,unskilled resident,142.52,1,"Jóvenes, crédito pequeño"
+842,23,female,2,own,little,unknown,1943,18,repairs,19-25,skilled,107.94,1,"Jóvenes, crédito pequeño"
+843,50,male,2,own,little,unknown,1559,24,business,36-50,skilled,64.96,0,"Mayores, crédito pequeño"
+844,47,male,2,own,little,unknown,3422,18,furniture/equipment,36-50,skilled,190.11,0,"Mayores, crédito pequeño"
+845,35,male,2,own,unknown,moderate,3976,21,furniture/equipment,26-35,skilled,189.33,2,Crédito alto y largo plazo
+846,68,male,2,rent,unknown,unknown,6761,18,car,51+,skilled,375.61,0,"Mayores, crédito pequeño"
+847,28,male,2,own,little,unknown,1249,24,car,26-35,skilled,52.04,1,"Jóvenes, crédito pequeño"
+848,59,male,2,own,little,little,1364,9,radio/TV,51+,skilled,151.56,0,"Mayores, crédito pequeño"
+849,57,male,1,own,little,little,709,12,radio/TV,51+,unskilled resident,59.08,0,"Mayores, crédito pequeño"
+850,33,male,2,rent,little,little,2235,20,car,26-35,skilled,111.75,1,"Jóvenes, crédito pequeño"
+851,43,male,2,own,unknown,unknown,4042,24,car,36-50,skilled,168.42,2,Crédito alto y largo plazo
+852,35,male,2,free,little,unknown,1471,15,radio/TV,26-35,skilled,98.07,1,"Jóvenes, crédito pequeño"
+853,32,male,1,free,little,little,1442,18,car,26-35,unskilled resident,80.11,1,"Jóvenes, crédito pequeño"
+854,45,male,2,own,little,unknown,10875,36,car,36-50,skilled,302.08,2,Crédito alto y largo plazo
+855,33,male,2,own,moderate,unknown,1474,24,car,26-35,skilled,61.42,1,"Jóvenes, crédito pequeño"
+856,40,female,2,own,unknown,unknown,894,10,education,36-50,skilled,89.4,1,"Jóvenes, crédito pequeño"
+857,28,male,2,free,little,unknown,3343,15,furniture/equipment,26-35,skilled,222.87,1,"Jóvenes, crédito pequeño"
+858,29,female,2,own,little,little,3959,15,car,26-35,skilled,263.93,1,"Jóvenes, crédito pequeño"
+859,26,male,2,rent,moderate,unknown,3577,9,car,26-35,skilled,397.44,1,"Jóvenes, crédito pequeño"
+860,27,male,2,own,rich,unknown,5804,24,car,26-35,skilled,241.83,2,Crédito alto y largo plazo
+861,28,male,2,own,little,unknown,2169,18,business,26-35,skilled,120.5,1,"Jóvenes, crédito pequeño"
+862,35,female,2,own,little,little,2439,24,radio/TV,26-35,skilled,101.63,1,"Jóvenes, crédito pequeño"
+863,32,male,1,own,rich,unknown,4526,27,furniture/equipment,26-35,unskilled resident,167.63,2,Crédito alto y largo plazo
+864,25,male,1,rent,little,unknown,2210,10,furniture/equipment,19-25,unskilled resident,221.0,1,"Jóvenes, crédito pequeño"
+865,20,female,2,rent,quite rich,unknown,2221,15,furniture/equipment,19-25,skilled,148.07,1,"Jóvenes, crédito pequeño"
+866,27,female,2,own,little,little,2389,18,radio/TV,26-35,skilled,132.72,1,"Jóvenes, crédito pequeño"
+867,42,male,2,own,little,unknown,3331,12,furniture/equipment,36-50,skilled,277.58,0,"Mayores, crédito pequeño"
+868,37,male,2,own,unknown,unknown,7409,36,business,36-50,skilled,205.81,2,Crédito alto y largo plazo
+869,24,female,2,rent,little,little,652,12,furniture/equipment,19-25,skilled,54.33,1,"Jóvenes, crédito pequeño"
+870,40,female,2,own,quite rich,unknown,7678,36,furniture/equipment,36-50,skilled,213.28,2,Crédito alto y largo plazo
+871,46,male,2,own,little,rich,1343,6,car,36-50,skilled,223.83,0,"Mayores, crédito pequeño"
+872,26,male,2,own,moderate,little,1382,24,business,26-35,skilled,57.58,1,"Jóvenes, crédito pequeño"
+873,24,female,2,own,unknown,unknown,874,15,domestic appliances,19-25,skilled,58.27,1,"Jóvenes, crédito pequeño"
+874,29,male,1,own,little,little,3590,12,furniture/equipment,26-35,unskilled resident,299.17,1,"Jóvenes, crédito pequeño"
+875,40,female,2,own,rich,moderate,1322,11,car,36-50,skilled,120.18,1,"Jóvenes, crédito pequeño"
+876,36,male,3,free,little,little,1940,18,radio/TV,36-50,highly skilled,107.78,1,"Jóvenes, crédito pequeño"
+877,28,male,2,own,little,unknown,3595,36,radio/TV,26-35,skilled,99.86,2,Crédito alto y largo plazo
+878,27,male,3,free,little,little,1422,9,car,26-35,highly skilled,158.0,1,"Jóvenes, crédito pequeño"
+879,36,male,2,own,unknown,unknown,6742,30,radio/TV,36-50,skilled,224.73,2,Crédito alto y largo plazo
+880,38,male,3,own,little,unknown,7814,24,car,36-50,highly skilled,325.58,2,Crédito alto y largo plazo
+881,48,male,2,free,unknown,unknown,9277,24,car,36-50,skilled,386.54,2,Crédito alto y largo plazo
+882,36,male,2,own,unknown,moderate,2181,30,car,36-50,skilled,72.7,2,Crédito alto y largo plazo
+883,65,female,0,own,little,unknown,1098,18,radio/TV,51+,unskilled non-resident,61.0,0,"Mayores, crédito pequeño"
+884,43,male,2,own,little,moderate,4057,24,furniture/equipment,36-50,skilled,169.04,2,Crédito alto y largo plazo
+885,53,female,2,own,little,little,795,12,education,51+,skilled,66.25,0,"Mayores, crédito pequeño"
+886,34,male,2,own,unknown,moderate,2825,24,business,26-35,skilled,117.71,1,"Jóvenes, crédito pequeño"
+887,23,male,2,own,little,moderate,15672,48,business,19-25,skilled,326.5,2,Crédito alto y largo plazo
+888,34,male,3,own,little,unknown,6614,36,car,26-35,highly skilled,183.72,2,Crédito alto y largo plazo
+889,40,male,2,rent,unknown,unknown,7824,28,car,36-50,skilled,279.43,2,Crédito alto y largo plazo
+890,43,male,3,own,little,little,2442,27,business,36-50,highly skilled,90.44,0,"Mayores, crédito pequeño"
+891,46,male,2,own,little,unknown,1829,15,radio/TV,36-50,skilled,121.93,0,"Mayores, crédito pequeño"
+892,38,male,1,own,little,little,2171,12,car,36-50,unskilled resident,180.92,1,"Jóvenes, crédito pequeño"
+893,34,male,2,own,little,moderate,5800,36,car,26-35,skilled,161.11,2,Crédito alto y largo plazo
+894,29,male,2,own,unknown,unknown,1169,18,radio/TV,26-35,skilled,64.94,1,"Jóvenes, crédito pequeño"
+895,31,male,3,own,unknown,unknown,8947,36,car,26-35,highly skilled,248.53,2,Crédito alto y largo plazo
+896,28,female,3,rent,little,little,2606,21,radio/TV,26-35,highly skilled,124.1,1,"Jóvenes, crédito pequeño"
+897,35,female,2,own,rich,unknown,1592,12,furniture/equipment,26-35,skilled,132.67,1,"Jóvenes, crédito pequeño"
+898,33,female,1,rent,unknown,unknown,2186,15,furniture/equipment,26-35,unskilled resident,145.73,1,"Jóvenes, crédito pequeño"
+899,42,male,2,own,little,little,4153,18,furniture/equipment,36-50,skilled,230.72,0,"Mayores, crédito pequeño"
+900,43,male,2,rent,little,little,2625,16,car,36-50,skilled,164.06,0,"Mayores, crédito pequeño"
+901,44,male,2,own,unknown,unknown,3485,20,car,36-50,skilled,174.25,0,"Mayores, crédito pequeño"
+902,42,male,2,free,unknown,unknown,10477,36,car,36-50,skilled,291.03,2,Crédito alto y largo plazo
+903,40,male,2,rent,unknown,unknown,1386,15,radio/TV,36-50,skilled,92.4,1,"Jóvenes, crédito pequeño"
+904,36,male,3,own,little,unknown,1278,24,radio/TV,36-50,highly skilled,53.25,1,"Jóvenes, crédito pequeño"
+905,20,male,3,rent,little,little,1107,12,radio/TV,19-25,highly skilled,92.25,1,"Jóvenes, crédito pequeño"
+906,24,male,1,own,unknown,little,3763,21,car,19-25,unskilled resident,179.19,1,"Jóvenes, crédito pequeño"
+907,27,male,2,own,unknown,moderate,3711,36,education,26-35,skilled,103.08,2,Crédito alto y largo plazo
+908,46,female,1,own,little,unknown,3594,15,car,36-50,unskilled resident,239.6,0,"Mayores, crédito pequeño"
+909,33,female,1,own,unknown,moderate,3195,9,car,26-35,unskilled resident,355.0,1,"Jóvenes, crédito pequeño"
+910,34,female,2,own,little,unknown,4454,36,radio/TV,26-35,skilled,123.72,2,Crédito alto y largo plazo
+911,25,female,1,own,little,moderate,4736,24,furniture/equipment,19-25,unskilled resident,197.33,2,Crédito alto y largo plazo
+912,25,female,2,own,unknown,moderate,2991,30,radio/TV,19-25,skilled,99.7,2,Crédito alto y largo plazo
+913,28,male,2,own,rich,unknown,2142,11,business,26-35,skilled,194.73,1,"Jóvenes, crédito pequeño"
+914,31,male,2,rent,little,little,3161,24,business,26-35,skilled,131.71,1,"Jóvenes, crédito pequeño"
+915,32,female,3,own,little,moderate,18424,48,vacation/others,26-35,highly skilled,383.83,2,Crédito alto y largo plazo
+916,32,male,2,own,moderate,unknown,2848,10,car,26-35,skilled,284.8,1,"Jóvenes, crédito pequeño"
+917,68,male,3,own,little,little,14896,6,car,51+,highly skilled,2482.67,0,"Mayores, crédito pequeño"
+918,33,male,2,own,moderate,little,2359,24,furniture/equipment,26-35,skilled,98.29,1,"Jóvenes, crédito pequeño"
+919,39,male,3,rent,little,little,3345,24,furniture/equipment,36-50,highly skilled,139.38,2,Crédito alto y largo plazo
+920,28,female,2,own,little,unknown,1817,18,furniture/equipment,26-35,skilled,100.94,1,"Jóvenes, crédito pequeño"
+921,37,male,3,own,quite rich,unknown,12749,48,radio/TV,36-50,highly skilled,265.6,2,Crédito alto y largo plazo
+922,22,female,2,rent,little,little,1366,9,radio/TV,19-25,skilled,151.78,1,"Jóvenes, crédito pequeño"
+923,30,male,2,rent,little,moderate,2002,12,car,26-35,skilled,166.83,1,"Jóvenes, crédito pequeño"
+924,55,male,2,own,little,little,6872,24,furniture/equipment,51+,skilled,286.33,0,"Mayores, crédito pequeño"
+925,46,male,2,own,little,little,697,12,car,36-50,skilled,58.08,0,"Mayores, crédito pequeño"
+926,21,female,2,rent,little,little,1049,18,furniture/equipment,19-25,skilled,58.28,1,"Jóvenes, crédito pequeño"
+927,39,male,2,free,little,little,10297,48,car,36-50,skilled,214.52,2,Crédito alto y largo plazo
+928,58,male,2,own,unknown,unknown,1867,30,radio/TV,51+,skilled,62.23,0,"Mayores, crédito pequeño"
+929,43,male,1,own,little,little,1344,12,car,36-50,unskilled resident,112.0,0,"Mayores, crédito pequeño"
+930,24,male,1,own,little,little,1747,24,furniture/equipment,19-25,unskilled resident,72.79,1,"Jóvenes, crédito pequeño"
+931,22,female,2,own,little,moderate,1670,9,radio/TV,19-25,skilled,185.56,1,"Jóvenes, crédito pequeño"
+932,30,male,2,own,little,unknown,1224,9,car,26-35,skilled,136.0,1,"Jóvenes, crédito pequeño"
+933,42,male,2,own,quite rich,unknown,522,12,radio/TV,36-50,skilled,43.5,1,"Jóvenes, crédito pequeño"
+934,23,female,2,own,little,little,1498,12,radio/TV,19-25,skilled,124.83,1,"Jóvenes, crédito pequeño"
+935,30,male,3,own,moderate,moderate,1919,30,radio/TV,26-35,highly skilled,63.97,1,"Jóvenes, crédito pequeño"
+936,28,female,1,own,little,rich,745,9,radio/TV,26-35,unskilled resident,82.78,1,"Jóvenes, crédito pequeño"
+937,30,male,3,rent,little,moderate,2063,6,radio/TV,26-35,highly skilled,343.83,1,"Jóvenes, crédito pequeño"
+938,42,male,2,free,little,moderate,6288,60,education,36-50,skilled,104.8,2,Crédito alto y largo plazo
+939,46,male,3,own,unknown,unknown,6842,24,car,36-50,highly skilled,285.08,2,Crédito alto y largo plazo
+940,45,male,3,own,unknown,unknown,3527,12,car,36-50,highly skilled,293.92,0,"Mayores, crédito pequeño"
+941,31,male,1,own,little,unknown,1546,10,car,26-35,unskilled resident,154.6,1,"Jóvenes, crédito pequeño"
+942,31,male,2,own,unknown,unknown,929,24,furniture/equipment,26-35,skilled,38.71,1,"Jóvenes, crédito pequeño"
+943,42,male,1,own,little,unknown,1455,4,car,36-50,unskilled resident,363.75,0,"Mayores, crédito pequeño"
+944,46,female,2,rent,little,little,1845,15,furniture/equipment,36-50,skilled,123.0,0,"Mayores, crédito pequeño"
+945,30,female,2,own,quite rich,moderate,8358,48,car,26-35,skilled,174.13,2,Crédito alto y largo plazo
+946,30,male,2,free,quite rich,little,3349,24,furniture/equipment,26-35,skilled,139.54,1,"Jóvenes, crédito pequeño"
+947,38,male,3,own,unknown,unknown,2859,12,car,36-50,highly skilled,238.25,1,"Jóvenes, crédito pequeño"
+948,43,male,1,own,little,unknown,1533,18,furniture/equipment,36-50,unskilled resident,85.17,0,"Mayores, crédito pequeño"
+949,31,male,2,own,moderate,unknown,3621,24,radio/TV,26-35,skilled,150.88,2,Crédito alto y largo plazo
+950,40,male,0,own,little,moderate,3590,18,business,36-50,unskilled non-resident,199.44,1,"Jóvenes, crédito pequeño"
+951,24,male,2,own,little,little,2145,36,business,19-25,skilled,59.58,2,Crédito alto y largo plazo
+952,28,female,2,rent,quite rich,moderate,4113,24,car,26-35,skilled,171.38,2,Crédito alto y largo plazo
+953,26,female,3,own,little,unknown,10974,36,furniture/equipment,26-35,highly skilled,304.83,2,Crédito alto y largo plazo
+954,29,female,2,own,little,little,1893,12,car,26-35,skilled,157.75,1,"Jóvenes, crédito pequeño"
+955,57,female,3,rent,rich,little,1231,24,radio/TV,51+,highly skilled,51.29,0,"Mayores, crédito pequeño"
+956,49,male,1,own,unknown,rich,3656,30,radio/TV,36-50,unskilled resident,121.87,2,Crédito alto y largo plazo
+957,37,male,1,own,little,moderate,1154,9,radio/TV,36-50,unskilled resident,128.22,1,"Jóvenes, crédito pequeño"
+958,45,male,1,own,little,little,4006,28,car,36-50,unskilled resident,143.07,2,Crédito alto y largo plazo
+959,30,male,2,free,moderate,moderate,3069,24,furniture/equipment,26-35,skilled,127.88,1,"Jóvenes, crédito pequeño"
+960,30,male,2,rent,little,unknown,1740,6,radio/TV,26-35,skilled,290.0,1,"Jóvenes, crédito pequeño"
+961,47,male,2,own,little,moderate,2353,21,car,36-50,skilled,112.05,0,"Mayores, crédito pequeño"
+962,29,male,2,own,unknown,unknown,3556,15,car,26-35,skilled,237.07,1,"Jóvenes, crédito pequeño"
+963,35,male,2,own,quite rich,unknown,2397,24,radio/TV,26-35,skilled,99.88,1,"Jóvenes, crédito pequeño"
+964,22,male,1,own,little,moderate,454,6,repairs,19-25,unskilled resident,75.67,1,"Jóvenes, crédito pequeño"
+965,26,female,2,own,unknown,moderate,1715,30,radio/TV,26-35,skilled,57.17,1,"Jóvenes, crédito pequeño"
+966,23,male,1,own,quite rich,moderate,2520,27,radio/TV,19-25,unskilled resident,93.33,1,"Jóvenes, crédito pequeño"
+967,54,female,3,rent,little,unknown,3568,15,radio/TV,51+,highly skilled,237.87,0,"Mayores, crédito pequeño"
+968,29,male,2,rent,unknown,unknown,7166,42,radio/TV,26-35,skilled,170.62,2,Crédito alto y largo plazo
+969,40,male,1,own,little,little,3939,11,car,36-50,unskilled resident,358.09,1,"Jóvenes, crédito pequeño"
+970,22,male,2,own,moderate,moderate,1514,15,repairs,19-25,skilled,100.93,1,"Jóvenes, crédito pequeño"
+971,43,male,1,own,little,unknown,7393,24,car,36-50,unskilled resident,308.04,2,Crédito alto y largo plazo
+972,29,female,0,rent,little,little,1193,24,car,26-35,unskilled non-resident,49.71,1,"Jóvenes, crédito pequeño"
+973,36,male,2,rent,little,little,7297,60,business,36-50,skilled,121.62,2,Crédito alto y largo plazo
+974,33,female,2,own,little,unknown,2831,30,radio/TV,26-35,skilled,94.37,2,Crédito alto y largo plazo
+975,57,female,1,own,quite rich,rich,1258,24,radio/TV,51+,unskilled resident,52.42,0,"Mayores, crédito pequeño"
+976,64,female,2,own,little,moderate,753,6,radio/TV,51+,skilled,125.5,0,"Mayores, crédito pequeño"
+977,42,male,2,own,unknown,moderate,2427,18,business,36-50,skilled,134.83,0,"Mayores, crédito pequeño"
+978,47,male,1,own,little,unknown,2538,24,car,36-50,unskilled resident,105.75,0,"Mayores, crédito pequeño"
+979,25,male,2,rent,moderate,moderate,1264,15,car,19-25,skilled,84.27,1,"Jóvenes, crédito pequeño"
+980,49,male,2,own,little,moderate,8386,30,furniture/equipment,36-50,skilled,279.53,2,Crédito alto y largo plazo
+981,33,male,3,rent,little,unknown,4844,48,business,26-35,highly skilled,100.92,2,Crédito alto y largo plazo
+982,28,female,3,own,moderate,rich,2923,21,car,26-35,highly skilled,139.19,1,"Jóvenes, crédito pequeño"
+983,26,male,2,own,little,little,8229,36,car,26-35,skilled,228.58,2,Crédito alto y largo plazo
+984,30,male,1,own,little,unknown,2028,24,furniture/equipment,26-35,unskilled resident,84.5,1,"Jóvenes, crédito pequeño"
+985,25,female,2,rent,little,little,1433,15,furniture/equipment,19-25,skilled,95.53,1,"Jóvenes, crédito pequeño"
+986,33,male,2,own,little,rich,6289,42,business,26-35,skilled,149.74,2,Crédito alto y largo plazo
+987,64,female,2,own,moderate,unknown,1409,13,radio/TV,51+,skilled,108.38,0,"Mayores, crédito pequeño"
+988,29,male,3,free,little,little,6579,24,car,26-35,highly skilled,274.13,2,Crédito alto y largo plazo
+989,48,male,1,own,little,moderate,1743,24,radio/TV,36-50,unskilled resident,72.63,0,"Mayores, crédito pequeño"
+990,37,male,1,own,unknown,unknown,3565,12,education,36-50,unskilled resident,297.08,1,"Jóvenes, crédito pequeño"
+991,34,male,1,own,moderate,unknown,1569,15,radio/TV,26-35,unskilled resident,104.6,1,"Jóvenes, crédito pequeño"
+992,23,male,1,rent,unknown,little,1936,18,radio/TV,19-25,unskilled resident,107.56,1,"Jóvenes, crédito pequeño"
+993,30,male,3,own,little,little,3959,36,furniture/equipment,26-35,highly skilled,109.97,2,Crédito alto y largo plazo
+994,50,male,2,own,unknown,unknown,2390,12,car,36-50,skilled,199.17,0,"Mayores, crédito pequeño"
+995,31,female,1,own,little,unknown,1736,12,furniture/equipment,26-35,unskilled resident,144.67,1,"Jóvenes, crédito pequeño"
+996,40,male,3,own,little,little,3857,30,car,36-50,highly skilled,128.57,2,Crédito alto y largo plazo
+997,38,male,2,own,little,unknown,804,12,radio/TV,36-50,skilled,67.0,1,"Jóvenes, crédito pequeño"
+998,23,male,2,free,little,little,1845,45,radio/TV,19-25,skilled,41.0,2,Crédito alto y largo plazo
+999,27,male,2,own,moderate,moderate,4576,45,car,26-35,skilled,101.69,2,Crédito alto y largo plazo
